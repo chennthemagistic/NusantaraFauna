@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Konservasi — NusantaraFauna</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#798e86",
+            "charcoal-black": "#1A1D1C",
+            "on-secondary-fixed": "#341100",
+            "primary": "#000f0a",
+            "primary-fixed-dim": "#b5ccc2",
+            "pure-white": "#FFFFFF",
+            "surface-tint": "#4e635b",
+            "soft-stone": "#E5E7EB",
+            "error-container": "#ffdad6",
+            "inverse-surface": "#29322f",
+            "tertiary-fixed-dim": "#e5bdbb",
+            "outline-variant": "#c2c8c4",
+            "on-tertiary-container": "#a4817f",
+            "surface-variant": "#dae5e0",
+            "warm-ivory": "#F8F9F6",
+            "outline": "#727875",
+            "on-primary-fixed-variant": "#374b44",
+            "on-background": "#141d1a",
+            "on-surface": "#141d1a",
+            "on-primary": "#ffffff",
+            "background": "#f1fcf6",
+            "primary-container": "#122620",
+            "crimson-alert": "#B91C1C",
+            "secondary-fixed": "#ffdbcb",
+            "tertiary": "#190706",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-highest": "#dae5e0",
+            "secondary-container": "#fe8d4e",
+            "primary-fixed": "#d1e8de",
+            "surface-dim": "#d2dcd7",
+            "on-tertiary-fixed-variant": "#5c403e",
+            "surface": "#f1fcf6",
+            "on-secondary-fixed-variant": "#783100",
+            "soft-amber": "#FEF3C7",
+            "secondary-fixed-dim": "#ffb691",
+            "amber-text": "#B45309",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#0b1f19",
+            "on-error-container": "#93000a",
+            "surface-bright": "#f1fcf6",
+            "on-surface-variant": "#424845",
+            "on-tertiary": "#ffffff",
+            "error": "#ba1a1a",
+            "inverse-primary": "#b5ccc2",
+            "surface-container-low": "#ecf6f1",
+            "on-secondary-container": "#6d2c00",
+            "tertiary-container": "#331c1b",
+            "tertiary-fixed": "#ffdad8",
+            "on-tertiary-fixed": "#2b1515",
+            "inverse-on-surface": "#e9f3ee",
+            "surface-container-high": "#e0ebe5",
+            "surface-container": "#e6f0eb",
+            "secondary": "#9d4405"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "title-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-sm-italic": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg": [
+              "Playfair Display"
+            ],
+            "label-md": [
+              "Plus Jakarta Sans"
+            ],
+            "body-md": [
+              "Plus Jakarta Sans"
+            ],
+            "body-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "label-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg-mobile": [
+              "Playfair Display"
+            ],
+            "headline-sm": [
+              "Playfair Display"
+            ]
+          },
+          "fontSize": {
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-lg": [
+              "32px",
+              {
+                "lineHeight": "40px",
+                "fontWeight": "700"
+              }
+            ],
+            "title-lg": [
+              "18px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "700"
+              }
+            ],
+            "body-sm-italic": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "label-md": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "500"
+              }
+            ],
+            "body-md": [
+              "15px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "fontWeight": "500"
+              }
+            ],
+            "display-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "42px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "700"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-charcoal-black font-body-md text-body-md antialiased selection:bg-primary-fixed selection:text-primary-container">
+<!-- TopNavBar -->
+<header class="bg-pure-white dark:bg-primary-container shadow-sm dark:shadow-none sticky top-0 z-50">
+<div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-20">
+<a class="font-headline-md text-headline-md font-bold text-charcoal-black dark:text-pure-white tracking-tight flex items-center" href="#">
+<span>Nusantara</span><span class="text-secondary">Fauna</span>
+</a>
+<nav class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-charcoal-black dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Jelajahi</a>
+<a class="font-label-md text-label-md text-charcoal-black dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Peta Habitat</a>
+<a class="font-label-md text-label-md text-secondary dark:text-secondary-container font-bold border-b-2 border-secondary dark:border-secondary-container pb-1 transition-colors duration-200" href="#">Konservasi</a>
+<a class="font-label-md text-label-md text-charcoal-black dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Donasi</a>
+</nav>
+<div class="flex items-center gap-3">
+<div class="relative hidden sm:block">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-[20px]">search</span>
+<input class="bg-surface-container-high border-0 rounded-lg pl-10 pr-4 py-2 font-body-md text-body-md text-charcoal-black placeholder:text-on-surface-variant focus:ring-2 focus:ring-secondary w-48 lg:w-64 transition-all" placeholder="Search" type="text"/>
+</div>
+<button aria-label="Menu" class="md:hidden p-2 rounded-lg text-charcoal-black hover:bg-surface-container-high transition-colors">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-7xl mx-auto px-6 py-8 space-y-16">
+<!-- Hero Banner -->
+<section class="relative bg-primary-container rounded-[20px] overflow-hidden shadow-sm">
+<div class="absolute inset-0">
+<img class="w-full h-full object-cover object-center opacity-55" data-alt="A lush, misty tropical rainforest canopy in Indonesia at dawn, with shafts of warm golden sunlight piercing through ancient dipterocarp trees and dense ferns. The atmosphere is serene, majestic, and deeply natural, rendered in rich deep forest greens and warm earth tones with editorial nature photography realism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDwDi-T4Ccxj80EHP4SBesLMYEOZ4vktkLnDka0hlp-S9ya41W7QWQ7M3vhohgWRllvEoQEItw5usTN7gw9HXvr7m_cBowWrEK-_LaOFSs-putgQ_Vc1m1YckRAKZo8M1P1hZXQ6XZ9imqg8dW8HwjObf65SZOE3xMeuLaVQBd4tM_3LsrK1ueqpXclBqVH3Buh1sNSkhmGUZycN-NUYmDTwRQAlqFhLN4Z7FjEM7k"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary-container via-primary-container/95 to-transparent"></div>
+</div>
+<div class="relative z-10 p-6 md:p-16 max-w-3xl">
+<span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-on-primary-fixed-variant/40 text-primary-fixed font-label-sm text-label-sm mb-6 backdrop-blur-sm">
+<span class="material-symbols-outlined text-[16px]">eco</span>
+          Misi Pelestarian Nusantara
+        </span>
+<h1 class="font-display-lg text-display-lg-mobile md:text-display-lg text-pure-white mb-6">
+          Melindungi Masa Depan Satwa Endemik Indonesia
+        </h1>
+<p class="font-body-lg text-body-lg text-inverse-on-surface mb-8 max-w-2xl">
+          Melalui kolaborasi riset ilmiah, restorasi koridor habitat alami, dan pemberdayaan masyarakat lokal di seluruh kepulauan, kita menjaga keanekaragaman hayati agar tetap lestari bagi generasi mendatang.
+        </p>
+<div class="flex flex-wrap items-center gap-4">
+<a class="inline-flex items-center gap-2 bg-secondary hover:bg-on-secondary-fixed-variant text-pure-white font-label-md text-label-md px-6 py-3 rounded-lg transition-all duration-200 active:scale-95" href="#program-unggulan">
+            Dukung Program
+            <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 bg-pure-white/10 hover:bg-pure-white/20 text-pure-white font-label-md text-label-md px-6 py-3 rounded-lg backdrop-blur-sm transition-all duration-200" href="#edukasi-iucn">
+            Pelajari Status IUCN
+          </a>
+</div>
+</div>
+</section>
+<!-- Baris Metrik Dampak Konservasi -->
+<section aria-label="Metrik Dampak Konservasi">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="bg-pure-white border border-soft-stone rounded-xl p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">pets</span>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-charcoal-black mb-1">142</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Spesies Dipantau</p>
+</div>
+</div>
+<div class="bg-pure-white border border-soft-stone rounded-xl p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">forest</span>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-charcoal-black mb-1">1.8 Juta</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Hektar Habitat Dilindungi</p>
+</div>
+</div>
+<div class="bg-pure-white border border-soft-stone rounded-xl p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">compost</span>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-charcoal-black mb-1">38</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Program Restorasi Aktif</p>
+</div>
+</div>
+<div class="bg-pure-white border border-soft-stone rounded-xl p-6 shadow-[0_2px_8px_rgba(0,0,0,0.03)] flex flex-col justify-between">
+<div class="w-10 h-10 rounded-lg bg-surface-container-low text-primary-container flex items-center justify-center mb-4">
+<span class="material-symbols-outlined">groups</span>
+</div>
+<div>
+<p class="font-headline-lg text-headline-lg text-charcoal-black mb-1">24.500+</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Kontributor</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Program Konservasi Unggulan -->
+<section class="space-y-8" id="program-unggulan">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+<div>
+<p class="font-label-md text-label-md text-secondary mb-2">Inisiatif Lapangan</p>
+<h2 class="font-headline-lg text-headline-lg text-charcoal-black">Program Konservasi Unggulan</h2>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant max-w-md">
+          Fokus intervensi strategis pada ekosistem kritis untuk mencegah kepunahan satwa kunci di Indonesia.
+        </p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- Card 1 -->
+<article class="group bg-pure-white border border-soft-stone rounded-xl p-3 shadow-[0_2px_8px_rgba(0,0,0,0.03)] hover:-translate-y-1 hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative aspect-[4/3] rounded-lg overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" data-alt="A wild Bornean orangutan mother and infant clinging to high rainforest branches in Kalimantan, surrounded by vibrant green foliage and soft morning mist. The natural editorial photography captures warm amber fur contrasting against deep forest greens, evoking urgency and tender preservation." src="https://lh3.googleusercontent.com/aida-public/AB6AXuC33NulKeFLDvVrlMDnacsGLQizMmrYLsCKBumOjq8hr0DEIy3vEGSV3SmzPOI3QXWWjuKjIM7BYnwPBYlGIlgds2lwkbDzCLhqPDyjOo9rB6MVa0vgtIenZQ-hYR7JuBUJFMGgfMBEzvjO4AoqmQePIQ2ZmpO2WCWsgmjj8H4ndoy3YE8JshjvQNOTJmcBaiAdDvurAq4n8_rtzOZO_zdCFGjMdgBE6Dto_ZtuhVU"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-pure-white font-label-sm text-label-sm backdrop-blur-sm">
+              Aktif • Kalimantan
+            </span>
+</div>
+<div class="px-2 pb-2 flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-charcoal-black mb-2">
+                Restorasi Koridor Orangutan Kalimantan
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                Penanaman kembali 45.000 pohon pakan alami untuk menghubungkan kantong-kantong hutan yang terfragmentasi.
+              </p>
+</div>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1.5">
+<span class="text-on-surface-variant">Progres Target</span>
+<span class="text-charcoal-black font-bold">78%</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 78%;"></div>
+</div>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-on-secondary-fixed-variant transition-colors" href="#">
+                Pelajari Selengkapnya
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="group bg-pure-white border border-soft-stone rounded-xl p-3 shadow-[0_2px_8px_rgba(0,0,0,0.03)] hover:-translate-y-1 hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative aspect-[4/3] rounded-lg overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" data-alt="A rare Javan rhinoceros wading through a shallow muddy stream inside the dense tropical lowland rainforest of Ujung Kulon National Park. Soft diffused daylight filters through the thick canopy, highlighting the textured armor-like skin in a calm, authoritative wildlife documentary style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCx7RTjHRNUN9xQUqB9ikJ_4oJtHdMpQJd2ReqKW0k9bOGxzya0ZNghR8zk_0o3dquXZOkIhJ_W9vgyYaPyURrpZ4o0PglytsnnGyfyVz15lcuZrDIop8Z5hRn9k_HGU5OdzM38eaW962um-7XL3WdlzR5WGr373IZTVrQgIvEjpsHj9x9Yw83yqARCjVKROX8njcbyw2He_ytYXGJfQiGEtFoto-qESdzbRVG8uCQ"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-crimson-alert text-pure-white font-label-sm text-label-sm">
+              Prioritas Kritis • Jawa
+            </span>
+</div>
+<div class="px-2 pb-2 flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-charcoal-black mb-2">
+                Perlindungan Badak Jawa Ujung Kulon
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                Patroli anti-perburuan berbasis teknologi kamera jebak dan pengendalian spesies invasif langkap.
+              </p>
+</div>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1.5">
+<span class="text-on-surface-variant">Progres Target</span>
+<span class="text-charcoal-black font-bold">64%</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-secondary rounded-full" style="width: 64%;"></div>
+</div>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-on-secondary-fixed-variant transition-colors" href="#">
+                Pelajari Selengkapnya
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="group bg-pure-white border border-soft-stone rounded-xl p-3 shadow-[0_2px_8px_rgba(0,0,0,0.03)] hover:-translate-y-1 hover:shadow-md transition-all duration-300 flex flex-col">
+<div class="relative aspect-[4/3] rounded-lg overflow-hidden mb-4">
+<img class="w-full h-full object-cover group-hover:scale-[1.03] transition-transform duration-500" data-alt="A vibrant Bird-of-Paradise Cenderawasih perched on a mossy branch in the misty highland rainforest of Papua, displaying its golden and crimson plumage. Crisp editorial wildlife photography with natural bokeh, celebrating Indonesia's extraordinary avian biodiversity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD5WPS-UZKDfUM5z0abvPv7kpsptT5KatxFUfcE7JpfH_TEz6NYztvPVxLkf8AvEHumWuY5elwV9QD5IpU8pzAzZ5lNvK-mvF_O2t6x4s5fJ97DV-o_VpQZFH1CKpXKHyElzRgX3fij8LQL9ULs9u2Bj8rUBtTb6Ps51D0OD56OoiAGINSqxsvkah28OJP4bgR3i0rypmY-J6juZ0ADr07kgazVwXLhAkyzDQ3fzwE"/>
+<span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-primary-container/90 text-pure-white font-label-sm text-label-sm backdrop-blur-sm">
+              Aktif • Papua
+            </span>
+</div>
+<div class="px-2 pb-2 flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-title-lg text-title-lg text-charcoal-black mb-2">
+                Konservasi Burung Cenderawasih Papua
+              </h3>
+<p class="font-body-md text-body-md text-on-surface-variant mb-4">
+                Pelatihan pemandu ekowisata adat dan perlindungan pohon menari (lek) dari penebangan liar.
+              </p>
+</div>
+<div class="space-y-4">
+<div>
+<div class="flex justify-between font-label-sm text-label-sm mb-1.5">
+<span class="text-on-surface-variant">Progres Target</span>
+<span class="text-charcoal-black font-bold">85%</span>
+</div>
+<div class="w-full h-2 bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-primary-container rounded-full" style="width: 85%;"></div>
+</div>
+</div>
+<a class="inline-flex items-center gap-1.5 font-label-md text-label-md text-secondary hover:text-on-secondary-fixed-variant transition-colors" href="#">
+                Pelajari Selengkapnya
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+</section>
+<!-- Status & Edukasi IUCN -->
+<section class="bg-pure-white border border-soft-stone rounded-[20px] p-6 md:p-12 shadow-[0_2px_8px_rgba(0,0,0,0.03)]" id="edukasi-iucn">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+<div class="lg:col-span-5 space-y-6">
+<div>
+<p class="font-label-md text-label-md text-secondary mb-2">Memahami Risiko Kepunahan</p>
+<h2 class="font-headline-lg text-headline-lg text-charcoal-black mb-3">Status &amp; Edukasi IUCN</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Daftar Merah IUCN menjadi acuan ilmiah global untuk menentukan tingkat keterancaman satwa endemik Indonesia.
+            </p>
+</div>
+<div class="space-y-4">
+<div class="p-4 rounded-xl bg-warm-ivory border border-soft-stone flex items-start gap-4">
+<span class="px-3 py-1 rounded-full bg-crimson-alert text-pure-white font-label-sm text-label-sm shrink-0">
+                Kritis
+              </span>
+<div>
+<h3 class="font-title-lg text-title-lg text-charcoal-black mb-1">Critically Endangered (CR)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Menghadapi risiko kepunahan sangat tinggi di alam liar dalam waktu dekat. Contoh: Badak Jawa, Harimau Sumatra, Jalak Bali.
+                </p>
+</div>
+</div>
+<div class="p-4 rounded-xl bg-warm-ivory border border-soft-stone flex items-start gap-4">
+<span class="px-3 py-1 rounded-full bg-soft-amber text-amber-text font-label-sm text-label-sm shrink-0">
+                Terancam
+              </span>
+<div>
+<h3 class="font-title-lg text-title-lg text-charcoal-black mb-1">Endangered (EN)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                  Populasi menurun drastis akibat penyempitan habitat dan perburuan. Contoh: Anoa, Komodo, Maleo Senkawor.
+                </p>
+</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-7 bg-surface-container-low rounded-xl p-6 md:p-8 space-y-6">
+<h3 class="font-headline-sm text-headline-sm text-charcoal-black">
+            Langkah Nyata yang Bisa Anda Lakukan
+          </h3>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="bg-pure-white rounded-xl p-5 border border-soft-stone">
+<span class="material-symbols-outlined text-secondary mb-3">travel_explore</span>
+<h4 class="font-title-lg text-title-lg text-charcoal-black mb-1">Ekowisata Bertanggung Jawab</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Pilih operator wisata lokal yang mematuhi jarak aman satwa dan tidak meninggalkan sampah di kawasan konservasi.
+              </p>
+</div>
+<div class="bg-pure-white rounded-xl p-5 border border-soft-stone">
+<span class="material-symbols-outlined text-secondary mb-3">gavel</span>
+<h4 class="font-title-lg text-title-lg text-charcoal-black mb-1">Tolak Perdagangan Satwa</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Jangan membeli satwa liar dilindungi sebagai peliharaan maupun suvenir berbahan bagian tubuh satwa.
+              </p>
+</div>
+<div class="bg-pure-white rounded-xl p-5 border border-soft-stone">
+<span class="material-symbols-outlined text-secondary mb-3">volunteer_activism</span>
+<h4 class="font-title-lg text-title-lg text-charcoal-black mb-1">Dukung Riset &amp; Restorasi</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Berkontribusi langsung pada program adopsi pohon koridor atau pendanaan patroli jagawana di lapangan.
+              </p>
+</div>
+<div class="bg-pure-white rounded-xl p-5 border border-soft-stone">
+<span class="material-symbols-outlined text-secondary mb-3">campaign</span>
+<h4 class="font-title-lg text-title-lg text-charcoal-black mb-1">Sebarkan Edukasi Ilmiah</h4>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Bagikan informasi akurat mengenai status satwa endemik untuk membangun kesadaran kolektif di lingkungan Anda.
+              </p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-warm-ivory dark:bg-primary-container border-t border-outline-variant dark:border-outline mt-16">
+<div class="max-w-7xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<a class="font-headline-md text-headline-md font-bold text-charcoal-black dark:text-pure-white" href="#">
+<span>Nusantara</span><span class="text-secondary">Fauna</span>
+</a>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-inverse-on-surface text-center md:text-left">
+          © 2025 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.
+        </p>
+</div>
+<nav class="flex flex-wrap items-center justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Jelajahi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Peta Habitat</a>
+<a class="font-label-sm text-label-sm text-secondary dark:text-secondary-container font-bold transition-colors duration-200" href="#">Konservasi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Donasi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Tentang Kami</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Kontak</a>
+</nav>
+</div>
+</footer>
+</body></html>

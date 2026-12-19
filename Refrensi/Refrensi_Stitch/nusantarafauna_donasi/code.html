@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Donasi — NusantaraFauna</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,400&amp;family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#798e86",
+            "charcoal-black": "#1A1D1C",
+            "on-secondary-fixed": "#341100",
+            "primary": "#000f0a",
+            "primary-fixed-dim": "#b5ccc2",
+            "pure-white": "#FFFFFF",
+            "surface-tint": "#4e635b",
+            "soft-stone": "#E5E7EB",
+            "error-container": "#ffdad6",
+            "inverse-surface": "#29322f",
+            "tertiary-fixed-dim": "#e5bdbb",
+            "outline-variant": "#c2c8c4",
+            "on-tertiary-container": "#a4817f",
+            "surface-variant": "#dae5e0",
+            "warm-ivory": "#F8F9F6",
+            "outline": "#727875",
+            "on-primary-fixed-variant": "#374b44",
+            "on-background": "#141d1a",
+            "on-surface": "#141d1a",
+            "on-primary": "#ffffff",
+            "background": "#f1fcf6",
+            "primary-container": "#122620",
+            "crimson-alert": "#B91C1C",
+            "secondary-fixed": "#ffdbcb",
+            "tertiary": "#190706",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-highest": "#dae5e0",
+            "secondary-container": "#fe8d4e",
+            "primary-fixed": "#d1e8de",
+            "surface-dim": "#d2dcd7",
+            "on-tertiary-fixed-variant": "#5c403e",
+            "surface": "#f1fcf6",
+            "on-secondary-fixed-variant": "#783100",
+            "soft-amber": "#FEF3C7",
+            "secondary-fixed-dim": "#ffb691",
+            "amber-text": "#B45309",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#0b1f19",
+            "on-error-container": "#93000a",
+            "surface-bright": "#f1fcf6",
+            "on-surface-variant": "#424845",
+            "on-tertiary": "#ffffff",
+            "error": "#ba1a1a",
+            "inverse-primary": "#b5ccc2",
+            "surface-container-low": "#ecf6f1",
+            "on-secondary-container": "#6d2c00",
+            "tertiary-container": "#331c1b",
+            "tertiary-fixed": "#ffdad8",
+            "on-tertiary-fixed": "#2b1515",
+            "inverse-on-surface": "#e9f3ee",
+            "surface-container-high": "#e0ebe5",
+            "surface-container": "#e6f0eb",
+            "secondary": "#9d4405"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "headline-md": [
+              "Plus Jakarta Sans"
+            ],
+            "headline-lg": [
+              "Playfair Display"
+            ],
+            "title-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "body-sm-italic": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg": [
+              "Playfair Display"
+            ],
+            "label-md": [
+              "Plus Jakarta Sans"
+            ],
+            "body-md": [
+              "Plus Jakarta Sans"
+            ],
+            "body-lg": [
+              "Plus Jakarta Sans"
+            ],
+            "label-sm": [
+              "Plus Jakarta Sans"
+            ],
+            "display-lg-mobile": [
+              "Playfair Display"
+            ],
+            "headline-sm": [
+              "Playfair Display"
+            ]
+          },
+          "fontSize": {
+            "headline-md": [
+              "24px",
+              {
+                "lineHeight": "32px",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-lg": [
+              "32px",
+              {
+                "lineHeight": "40px",
+                "fontWeight": "700"
+              }
+            ],
+            "title-lg": [
+              "18px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "700"
+              }
+            ],
+            "body-sm-italic": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "400"
+              }
+            ],
+            "display-lg": [
+              "56px",
+              {
+                "lineHeight": "64px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "label-md": [
+              "13px",
+              {
+                "lineHeight": "18px",
+                "fontWeight": "500"
+              }
+            ],
+            "body-md": [
+              "15px",
+              {
+                "lineHeight": "24px",
+                "fontWeight": "400"
+              }
+            ],
+            "body-lg": [
+              "16px",
+              {
+                "lineHeight": "26px",
+                "fontWeight": "400"
+              }
+            ],
+            "label-sm": [
+              "12px",
+              {
+                "lineHeight": "16px",
+                "fontWeight": "500"
+              }
+            ],
+            "display-lg-mobile": [
+              "36px",
+              {
+                "lineHeight": "42px",
+                "letterSpacing": "-0.02em",
+                "fontWeight": "700"
+              }
+            ],
+            "headline-sm": [
+              "20px",
+              {
+                "lineHeight": "28px",
+                "fontWeight": "700"
+              }
+            ]
+          }
+        },
+      },
+    }
+  </script>
+</head>
+<body class="bg-warm-ivory text-charcoal-black font-body-md text-body-md antialiased min-h-screen flex flex-col">
+<!-- Top Navigation Bar -->
+<header class="sticky top-0 z-50 w-full bg-pure-white dark:bg-primary-container shadow-sm dark:shadow-none">
+<div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-20">
+<!-- Brand Wordmark -->
+<a class="font-headline-md text-headline-md font-bold tracking-tight flex items-center" href="#">
+<span class="text-charcoal-black dark:text-pure-white">Nusantara</span><span class="text-secondary dark:text-secondary-container">Fauna</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-charcoal-black dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Jelajahi</a>
+<a class="font-label-md text-label-md text-charcoal-black dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Peta Habitat</a>
+<a class="font-label-md text-label-md text-charcoal-black dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Konservasi</a>
+<a aria-current="page" class="font-label-md text-label-md text-secondary dark:text-secondary-container font-bold border-b-2 border-secondary dark:border-secondary-container pb-1 transition-colors duration-200" href="#">Donasi</a>
+</nav>
+<!-- Search Bar on Right -->
+<div class="hidden md:flex items-center">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg pointer-events-none">search</span>
+<input aria-label="Search" class="bg-surface-container-highest/60 border-0 rounded-lg pl-10 pr-4 py-2 font-body-md text-body-md text-charcoal-black placeholder-on-surface-variant focus:ring-2 focus:ring-secondary w-52 transition-all duration-200" placeholder="Search" type="search"/>
+</div>
+</div>
+<!-- Mobile Menu Button -->
+<button aria-label="Buka menu" class="md:hidden p-2 rounded-lg text-charcoal-black hover:bg-surface-container transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden md:hidden bg-pure-white px-6 pb-6 pt-2 space-y-3 shadow-sm" id="mobile-menu">
+<a class="block py-2 font-label-md text-label-md text-charcoal-black hover:text-secondary" href="#">Jelajahi</a>
+<a class="block py-2 font-label-md text-label-md text-charcoal-black hover:text-secondary" href="#">Peta Habitat</a>
+<a class="block py-2 font-label-md text-label-md text-charcoal-black hover:text-secondary" href="#">Konservasi</a>
+<a class="block py-2 font-label-md text-label-md text-secondary font-bold" href="#">Donasi</a>
+<div class="relative pt-2">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-on-surface-variant text-lg pointer-events-none">search</span>
+<input aria-label="Search" class="w-full bg-surface-container-highest/60 border-0 rounded-lg pl-10 pr-4 py-2 font-body-md text-body-md text-charcoal-black placeholder-on-surface-variant focus:ring-2 focus:ring-secondary" placeholder="Search" type="search"/>
+</div>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 py-10 lg:py-16">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start">
+<!-- Kolom Kiri (60% -> 7 cols on 12-col grid) -->
+<section class="lg:col-span-7 space-y-10">
+<!-- Header & Intro -->
+<div class="space-y-4">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm">
+<span class="material-symbols-outlined text-base" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Program Konservasi Resmi NusantaraFauna</span>
+</div>
+<h1 class="font-display-lg-mobile text-display-lg-mobile md:font-headline-lg md:text-headline-lg lg:font-display-lg lg:text-display-lg text-primary-container">
+            Jadilah Bagian dari Pelestarian Satwa Nusantara
+          </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+            Setiap kontribusi Anda membantu melindungi habitat alami, mendanai patroli anti-perburuan, dan menyelamatkan satwa endemik Indonesia yang terancam punah agar tetap lestari bagi generasi mendatang.
+          </p>
+</div>
+<!-- Pilihan Program Adopsi / Donasi -->
+<div class="space-y-4">
+<div class="flex items-center justify-between">
+<h2 class="font-headline-sm text-headline-sm text-charcoal-black">Pilih Program Konservasi</h2>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Pilih salah satu fokus</span>
+</div>
+<div class="grid grid-cols-1 gap-4" id="program-list">
+<!-- Program Card 1 (Active by default) -->
+<button class="program-card text-left w-full bg-pure-white rounded-xl p-5 border-2 border-primary-container shadow-sm transition-all duration-200 flex items-start gap-4 hover:-translate-y-0.5" data-program="Adopsi Simbolis Harimau Sumatra" type="button">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A close-up editorial wildlife portrait of a Sumatran tiger resting amidst dense, misty tropical rainforest foliage in Sumatra. Soft morning sunlight filters through the canopy, highlighting its rich orange and black stripes. The mood is noble, serene, and urgent, rendered in an editorial nature-tech aesthetic with deep forest greens and warm earth tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBzAQA1rEvpATWLOpFEEotxaXBjH0zade4xqnGxVjhM29XWijBokKQVtbf_HQCNmxcni3oyfVfcBJatD6Hl7mGKIiqhVyAJAAcohz8haH4vL_B0QIHq2ihvnxKEYjO1CSh1F6hc7RrnsNF4ahh2nKhawmdq3HtSs-r_hfyreXZUZ7vMn1RDo6ZSQOPWXL54FyuBjjoIa_PgNI0m1l4KrHKQz16FfkIQH-saEYuNxyk"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<h3 class="font-title-lg text-title-lg text-charcoal-black">Adopsi Simbolis Harimau Sumatra</h3>
+<span class="material-symbols-outlined text-primary-container program-check" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                  Mendukung patroli hutan, kamera pemantau, dan mitigasi konflik manusia-harimau di Taman Nasional Kerinci Seblat.
+                </p>
+<div class="mt-3 flex items-center gap-3">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-crimson-alert text-pure-white font-label-sm text-label-sm">Kritis</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Tersisa ~400 individu di alam liar</span>
+</div>
+</div>
+</button>
+<!-- Program Card 2 -->
+<button class="program-card text-left w-full bg-pure-white rounded-xl p-5 border border-soft-stone shadow-sm transition-all duration-200 flex items-start gap-4 hover:-translate-y-0.5 hover:border-outline-variant" data-program="Restorasi Hutan Kalimantan" type="button">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="A lush, sun-dappled aerial view of a misty tropical rainforest canopy in Kalimantan, Borneo, with tall dipterocarp trees and winding rivers. Soft, natural light creates a calm, hopeful atmosphere. The editorial nature-tech visual style emphasizes deep forest greens, warm ivory mist, and pristine biodiversity." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIiSoCZXf8ADWLnzvZi4VTAJhrzZYxJqP9qbPh8IRdKnkpCGJfse05OM9b2greETCWvJCu11mmX3aFM4x9jEkwwGpHBzeoqWASmML2RaRDF0yWVWHWMQXCFn4DOpjFayUklMDzCRfrKQCzuLzyb71vBB_8o0swPygoe7vrmYDsnofXx8k7wNckwWnAUtcxRm5gnyyGx3FfExpzd8fW-T4DGLm2qH17zrx7Guo_E9o"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<h3 class="font-title-lg text-title-lg text-charcoal-black">Restorasi Hutan Kalimantan</h3>
+<span class="material-symbols-outlined text-outline-variant program-check">radio_button_unchecked</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                  Penanaman kembali koridor hijau untuk menghubungkan habitat orangutan, bekantan, dan enggang gading yang terfragmentasi.
+                </p>
+<div class="mt-3 flex items-center gap-3">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-soft-amber text-amber-text font-label-sm text-label-sm">Terancam</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Target 12.000 bibit pohon endemik</span>
+</div>
+</div>
+</button>
+<!-- Program Card 3 -->
+<button class="program-card text-left w-full bg-pure-white rounded-xl p-5 border border-soft-stone shadow-sm transition-all duration-200 flex items-start gap-4 hover:-translate-y-0.5 hover:border-outline-variant" data-program="Dana Darurat Satwa Kritis" type="button">
+<div class="w-20 h-20 rounded-lg overflow-hidden shrink-0 bg-surface-container">
+<img class="w-full h-full object-cover" data-alt="An evocative, respectful editorial photograph of a Javan rhinoceros wading through a shallow, sunlit jungle stream surrounded by lush tropical ferns. Warm, diffused light highlights the textures of its skin and the tranquil forest environment, evoking urgency and reverence in a clean nature-tech palette." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA4jXbJQ1rFt1KNojUCmg3FDooMwf5o_c4FfuCWyzq3RjGRkM1QeIyCQkRF9FEwA18QyZqwQYIhurw2adIlFkc58Axg3JVwF57Hv5f6O3MW6DvOisp9xR1Ea-7wmrPyaZXyTa5ZvXT2C8RyOVYVt9cWsIIgDF2LGqTNTRzQAWwlCPqp7MKwYgxFirm3_Jg3aFxMDv38OGszRtcYwjyBxdgPx68n4GJqyptbtm0avDA"/>
+</div>
+<div class="flex-1 min-w-0">
+<div class="flex items-center justify-between gap-2">
+<h3 class="font-title-lg text-title-lg text-charcoal-black">Dana Darurat Satwa Kritis</h3>
+<span class="material-symbols-outlined text-outline-variant program-check">radio_button_unchecked</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                  Respon cepat penyelamatan, rehabilitasi medis, dan pelepasliaran satwa korban perburuan maupun bencana alam.
+                </p>
+<div class="mt-3 flex items-center gap-3">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-full bg-crimson-alert text-pure-white font-label-sm text-label-sm">Prioritas Tinggi</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Siaga 24 jam di 5 pulau utama</span>
+</div>
+</div>
+</button>
+</div>
+</div>
+<!-- Transparansi Penggunaan Dana -->
+<div class="bg-pure-white rounded-xl p-6 border border-soft-stone shadow-sm space-y-5">
+<div class="flex items-center justify-between gap-4">
+<div>
+<h2 class="font-headline-sm text-headline-sm text-charcoal-black">Transparansi Penggunaan Dana</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">
+                Laporan alokasi dana publik NusantaraFauna diaudit secara berkala untuk akuntabilitas penuh.
+              </p>
+</div>
+<span class="material-symbols-outlined text-primary-container text-3xl hidden sm:block">pie_chart</span>
+</div>
+<!-- Stacked Progress Bar -->
+<div aria-label="Grafik alokasi dana: 80% Lapangan &amp; Habitat, 12% Riset &amp; Edukasi, 8% Operasional" class="w-full h-4 rounded-full overflow-hidden flex bg-surface-container-highest" role="img">
+<div class="bg-primary-container h-full" style="width: 80%" title="80% Lapangan &amp; Habitat"></div>
+<div class="bg-secondary h-full" style="width: 12%" title="12% Riset &amp; Edukasi"></div>
+<div class="bg-primary-fixed-dim h-full" style="width: 8%" title="8% Operasional"></div>
+</div>
+<!-- Legend Breakdown -->
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-1">
+<div class="flex items-start gap-3">
+<span class="w-3 h-3 rounded-full bg-primary-container mt-1.5 shrink-0"></span>
+<div>
+<div class="font-title-lg text-title-lg text-charcoal-black">80%</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Lapangan &amp; Habitat</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="w-3 h-3 rounded-full bg-secondary mt-1.5 shrink-0"></span>
+<div>
+<div class="font-title-lg text-title-lg text-charcoal-black">12%</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Riset &amp; Edukasi</div>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="w-3 h-3 rounded-full bg-primary-fixed-dim mt-1.5 shrink-0"></span>
+<div>
+<div class="font-title-lg text-title-lg text-charcoal-black">8%</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Operasional</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Kolom Kanan (40% -> 5 cols on 12-col grid) -->
+<aside class="lg:col-span-5 lg:sticky lg:top-28">
+<form class="bg-pure-white border border-soft-stone rounded-2xl shadow-sm p-6 sm:p-8 space-y-6" id="donation-form">
+<div class="space-y-1">
+<span class="font-label-sm text-label-sm text-secondary uppercase tracking-wider">Formulir Donasi</span>
+<h2 class="font-headline-sm text-headline-sm text-charcoal-black" id="selected-program-title">
+              Adopsi Simbolis Harimau Sumatra
+            </h2>
+</div>
+<!-- Toggle Frekuensi -->
+<div class="space-y-2">
+<label class="block font-label-md text-label-md text-charcoal-black">Frekuensi Donasi</label>
+<div class="grid grid-cols-2 gap-2 p-1 bg-warm-ivory rounded-xl border border-soft-stone">
+<button class="freq-btn py-2.5 px-4 rounded-lg font-label-md text-label-md bg-primary-container text-pure-white transition-all duration-200" data-freq="Sekali" type="button">
+                Sekali
+              </button>
+<button class="freq-btn py-2.5 px-4 rounded-lg font-label-md text-label-md text-charcoal-black hover:bg-pure-white transition-all duration-200" data-freq="Bulanan" type="button">
+                Bulanan
+              </button>
+</div>
+</div>
+<!-- Pilihan Nominal Cepat -->
+<div class="space-y-3">
+<label class="block font-label-md text-label-md text-charcoal-black">Pilih Nominal</label>
+<div class="grid grid-cols-2 gap-3">
+<button class="amount-btn py-3 px-4 rounded-lg border border-soft-stone bg-pure-white text-charcoal-black font-label-md text-label-md hover:border-primary-container transition-all duration-200" data-amount="50000" type="button">
+                Rp 50.000
+              </button>
+<button class="amount-btn py-3 px-4 rounded-lg border-2 border-primary-container bg-primary-fixed/40 text-primary-container font-label-md text-label-md font-bold transition-all duration-200" data-amount="150000" type="button">
+                Rp 150.000
+              </button>
+<button class="amount-btn py-3 px-4 rounded-lg border border-soft-stone bg-pure-white text-charcoal-black font-label-md text-label-md hover:border-primary-container transition-all duration-200" data-amount="500000" type="button">
+                Rp 500.000
+              </button>
+<button class="amount-btn py-3 px-4 rounded-lg border border-soft-stone bg-pure-white text-charcoal-black font-label-md text-label-md hover:border-primary-container transition-all duration-200" data-amount="1000000" type="button">
+                Rp 1.000.000
+              </button>
+</div>
+<!-- Input Nominal Custom -->
+<div class="relative pt-1">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-label-md text-label-md text-on-surface-variant">Rp</span>
+<input class="w-full pl-11 pr-4 py-3 rounded-lg border border-soft-stone bg-warm-ivory/50 font-body-md text-body-md text-charcoal-black focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="custom-amount" min="10000" name="amount" placeholder="Nominal lainnya" step="5000" type="number" value="150000"/>
+</div>
+</div>
+<!-- Input Nama & Email -->
+<div class="space-y-4">
+<div>
+<label class="block font-label-md text-label-md text-charcoal-black mb-1.5" for="donor-name">Nama Lengkap</label>
+<input class="w-full px-4 py-3 rounded-lg border border-soft-stone bg-pure-white font-body-md text-body-md text-charcoal-black placeholder-on-surface-variant focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="donor-name" name="name" placeholder="Masukkan nama Anda" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-charcoal-black mb-1.5" for="donor-email">Alamat Email</label>
+<input class="w-full px-4 py-3 rounded-lg border border-soft-stone bg-pure-white font-body-md text-body-md text-charcoal-black placeholder-on-surface-variant focus:border-primary-container focus:ring-1 focus:ring-primary-container" id="donor-email" name="email" placeholder="nama@email.com" required="" type="email"/>
+</div>
+</div>
+<!-- CTA Button -->
+<button class="w-full py-3.5 px-6 rounded-lg bg-secondary hover:bg-on-secondary-container text-pure-white font-label-md text-label-md font-bold shadow-sm transition-all duration-200 active:scale-95 flex items-center justify-center gap-2" type="submit">
+<span>Donasi Sekarang</span>
+<span class="material-symbols-outlined text-lg">arrow_forward</span>
+</button>
+<!-- Confirmation Message (Hidden by default) -->
+<div class="hidden rounded-lg bg-primary-fixed p-4 text-on-primary-fixed font-body-md text-body-md flex items-start gap-3" id="donation-feedback">
+<span class="material-symbols-outlined text-primary-container shrink-0" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+<p id="feedback-text"></p>
+</div>
+<!-- Trust Note -->
+<p class="font-label-sm text-label-sm text-on-surface-variant text-center flex items-center justify-center gap-1.5">
+<span class="material-symbols-outlined text-base">lock</span>
+<span>Transaksi aman &amp; sertifikat donasi dikirim otomatis ke email Anda.</span>
+</p>
+</form>
+</aside>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full bg-warm-ivory dark:bg-primary-container border-t border-outline-variant dark:border-outline">
+<div class="max-w-7xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<a class="font-headline-md text-headline-md font-bold text-charcoal-black dark:text-pure-white" href="#">
+<span>Nusantara</span><span class="text-secondary dark:text-secondary-container">Fauna</span>
+</a>
+<p class="font-body-md text-body-md text-on-surface-variant dark:text-inverse-on-surface text-center md:text-left">
+          © 2025 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.
+        </p>
+</div>
+<nav aria-label="Navigasi Footer" class="flex flex-wrap items-center justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Jelajahi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Peta Habitat</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Konservasi</a>
+<a class="font-label-sm text-label-sm text-secondary dark:text-secondary-container font-bold transition-colors duration-200" href="#">Donasi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Tentang Kami</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant dark:text-inverse-on-surface hover:text-secondary dark:hover:text-secondary-container transition-colors duration-200" href="#">Kontak</a>
+</nav>
+</div>
+</footer>
+<!-- Interactive Vanilla JS -->
+<script>
+    (function () {
+      // Mobile menu toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', () => {
+          mobileMenu.classList.toggle('hidden');
+        });
+      }
+
+      // Program selection
+      const programCards = document.querySelectorAll('.program-card');
+      const selectedProgramTitle = document.getElementById('selected-program-title');
+      let selectedProgram = 'Adopsi Simbolis Harimau Sumatra';
+
+      programCards.forEach(card => {
+        card.addEventListener('click', () => {
+          programCards.forEach(c => {
+            c.classList.remove('border-2', 'border-primary-container');
+            c.classList.add('border', 'border-soft-stone');
+            const icon = c.querySelector('.program-check');
+            if (icon) {
+              icon.textContent = 'radio_button_unchecked';
+              icon.classList.remove('text-primary-container');
+              icon.classList.add('text-outline-variant');
+              icon.style.fontVariationSettings = "'FILL' 0";
+            }
+          });
+
+          card.classList.remove('border', 'border-soft-stone');
+          card.classList.add('border-2', 'border-primary-container');
+          const activeIcon = card.querySelector('.program-check');
+          if (activeIcon) {
+            activeIcon.textContent = 'check_circle';
+            activeIcon.classList.remove('text-outline-variant');
+            activeIcon.classList.add('text-primary-container');
+            activeIcon.style.fontVariationSettings = "'FILL' 1";
+          }
+
+          selectedProgram = card.getAttribute('data-program');
+          if (selectedProgramTitle) {
+            selectedProgramTitle.textContent = selectedProgram;
+          }
+        });
+      });
+
+      // Frequency toggle
+      const freqButtons = document.querySelectorAll('.freq-btn');
+      let selectedFreq = 'Sekali';
+
+      freqButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          freqButtons.forEach(b => {
+            b.classList.remove('bg-primary-container', 'text-pure-white');
+            b.classList.add('text-charcoal-black', 'hover:bg-pure-white');
+          });
+          btn.classList.add('bg-primary-container', 'text-pure-white');
+          btn.classList.remove('text-charcoal-black', 'hover:bg-pure-white');
+          selectedFreq = btn.getAttribute('data-freq');
+        });
+      });
+
+      // Amount selection
+      const amountButtons = document.querySelectorAll('.amount-btn');
+      const customAmountInput = document.getElementById('custom-amount');
+
+      amountButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          amountButtons.forEach(b => {
+            b.classList.remove('border-2', 'border-primary-container', 'bg-primary-fixed/40', 'text-primary-container', 'font-bold');
+            b.classList.add('border', 'border-soft-stone', 'bg-pure-white', 'text-charcoal-black');
+          });
+          btn.classList.remove('border', 'border-soft-stone', 'bg-pure-white', 'text-charcoal-black');
+          btn.classList.add('border-2', 'border-primary-container', 'bg-primary-fixed/40', 'text-primary-container', 'font-bold');
+
+          if (customAmountInput) {
+            customAmountInput.value = btn.getAttribute('data-amount');
+          }
+        });
+      });
+
+      if (customAmountInput) {
+        customAmountInput.addEventListener('input', () => {
+          amountButtons.forEach(b => {
+            if (b.getAttribute('data-amount') === customAmountInput.value) {
+              b.classList.remove('border', 'border-soft-stone', 'bg-pure-white', 'text-charcoal-black');
+              b.classList.add('border-2', 'border-primary-container', 'bg-primary-fixed/40', 'text-primary-container', 'font-bold');
+            } else {
+              b.classList.remove('border-2', 'border-primary-container', 'bg-primary-fixed/40', 'text-primary-container', 'font-bold');
+              b.classList.add('border', 'border-soft-stone', 'bg-pure-white', 'text-charcoal-black');
+            }
+          });
+        });
+      }
+
+      // Form submission
+      const donationForm = document.getElementById('donation-form');
+      const feedbackBox = document.getElementById('donation-feedback');
+      const feedbackText = document.getElementById('feedback-text');
+
+      if (donationForm && feedbackBox && feedbackText) {
+        donationForm.addEventListener('submit', (e) => {
+          e.preventDefault();
+          const donorName = document.getElementById('donor-name').value.trim();
+          const amountVal = Number(customAmountInput.value || 0).toLocaleString('id-ID');
+          feedbackText.textContent = `Terima kasih, ${donorName}! Donasi ${selectedFreq.toLowerCase()} sebesar Rp ${amountVal} untuk "${selectedProgram}" telah kami catat.`;
+          feedbackBox.classList.remove('hidden');
+        });
+      }
+    })();
+  </script>
+</body></html>

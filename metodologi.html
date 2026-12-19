@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Metodologi &amp; Sumber — NusantaraFauna</title>
+  <meta name="description" content="Metodologi penyusunan data NusantaraFauna: kerangka status IUCN, verifikasi taksonomi, estimasi populasi dan tren, kredit foto, direktori rujukan 60 satwa endemik, serta disclaimer dan panduan sitasi.">
+  <meta name="theme-color" content="#122620">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');if(!('startViewTransition' in document))document.documentElement.classList.add('no-vt');</script>
+  <script src="assets/js/species-profiles.js" defer></script>
+  <script src="assets/js/references.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/regions-ecosystems.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="methodology">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+        <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Jelajahi</a>
+        <a class="nav-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="nav-link" href="konservasi.html">Konservasi</a>
+        <a class="nav-link" href="donasi.html">Donasi</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-search">
+          <div class="search-field" data-search>
+            
+            <input class="search-input" id="header-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="header-search-results" aria-autocomplete="list">
+            <div class="search-dropdown" id="header-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"><span data-menu-label>Menu</span></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Navigasi seluler">
+        <a class="mobile-nav-link" href="index.html">Jelajahi </a>
+        <a class="mobile-nav-link" href="peta-habitat.html">Peta Habitat </a>
+        <a class="mobile-nav-link" href="ekosistem.html">Ekosistem </a>
+        <a class="mobile-nav-link" href="konservasi.html">Konservasi </a>
+        <a class="mobile-nav-link" href="donasi.html">Donasi </a>
+        <a class="mobile-nav-link" href="metodologi.html">Metodologi &amp; Sumber </a>
+      </nav>
+      <div class="mobile-search">
+        <div class="search-field" data-search>
+          
+          <input class="search-input" id="mobile-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="mobile-search-results" aria-autocomplete="list">
+          <div class="search-dropdown" id="mobile-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-main methodology-main container">
+    <section class="method-hero" aria-labelledby="method-title">
+      <p class="eyebrow">Transparansi Ilmiah</p>
+      <h1 class="page-title" id="method-title">Metodologi &amp; Sumber Data</h1>
+      <p class="page-lead">Bagaimana NusantaraFauna menyusun, meninjau, dan memperbarui profil <span data-method-stat="total">60</span> satwa endemik Indonesia — beserta rujukan, kredit foto, dan batas penggunaan datanya.</p>
+
+      <dl class="editorial-strip" aria-label="Metadata editorial">
+        <div class="editorial-item">
+          <dt>Disusun oleh</dt>
+          <dd data-editorial="author">Tim Editorial NusantaraFauna</dd>
+        </div>
+        <div class="editorial-item">
+          <dt>Peninjau konten</dt>
+          <dd data-editorial="reviewer">Kurator Konten &amp; Konservasi NusantaraFauna</dd>
+        </div>
+        <div class="editorial-item">
+          <dt>Terakhir diperbarui</dt>
+          <dd><time datetime="2026-12-17" data-editorial="updated">17 Desember 2026</time></dd>
+        </div>
+        <div class="editorial-item">
+          <dt>Versi data</dt>
+          <dd><span data-editorial="version">2.2</span></dd>
+        </div>
+        <div class="editorial-item">
+          <dt>Siklus tinjauan</dt>
+          <dd>Ditinjau berkala, minimal dua kali setahun</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section id="cara-kami" aria-labelledby="method-how-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Cara Kami Menyusun Data</p>
+          <h2 class="section-title" id="method-how-title">Empat Prinsip Editorial</h2>
+        </div>
+        <p class="section-lead">Setiap angka dan pernyataan di katalog berangkat dari sumber yang dapat ditelusuri — dan kami menyatakan dengan jelas di mana batas kepastiannya.</p>
+      </div>
+
+      <div class="method-grid">
+        <article class="method-card" data-reveal style="--i:0">
+          <div class="method-card-head">
+            <span class="method-index" aria-hidden="true">01</span>
+            
+          </div>
+          <h3 class="method-card-title">Status Konservasi</h3>
+          <p class="method-card-desc">Kategori di katalog mengikuti kerangka IUCN Red List yang disederhanakan untuk edukasi. Ini ringkasan tingkat keterancaman, bukan penilaian risiko resmi yang dikeluarkan IUCN.</p>
+          <ul class="method-status-map">
+            <li><span class="badge badge-critical">Kritis</span><span class="method-status-eq">≈ Critically Endangered (CR)</span></li>
+            <li><span class="badge badge-amber">Terancam</span><span class="method-status-eq">≈ Endangered (EN)</span></li>
+            <li><span class="badge badge-protected">Rentan</span><span class="method-status-eq">≈ Vulnerable (VU)</span></li>
+          </ul>
+          <p class="method-card-meta">Komposisi katalog: <strong data-method-stat="kritis">13</strong> Kritis · <strong data-method-stat="terancam">30</strong> Terancam · <strong data-method-stat="rentan">17</strong> Rentan.</p>
+          <a class="text-link method-card-link" href="konservasi.html#edukasi-iucn">Pelajari kategori IUCN di halaman Konservasi </a>
+        </article>
+
+        <article class="method-card" data-reveal style="--i:1">
+          <div class="method-card-head">
+            <span class="method-index" aria-hidden="true">02</span>
+            
+          </div>
+          <h3 class="method-card-title">Taksonomi &amp; Sebaran</h3>
+          <p class="method-card-desc">Nama ilmiah serta kelas, ordo, dan famili mengacu pada basis data taksonomi yang dikelola komunitas ahli: Mammal Diversity Database untuk mamalia, IOC World Bird List untuk burung, dan The Reptile Database untuk reptil.</p>
+          <p class="method-card-meta">Kelas di katalog: <strong>Mammalia</strong> (<span data-method-stat="mamalia">30</span>) · <strong>Aves</strong> (<span data-method-stat="burung">22</span>) · <strong>Reptilia</strong> (<span data-method-stat="reptil">8</span>). Sebaran mengikuti enam wilayah biogeografi: Sumatra, Jawa, Kalimantan, Sulawesi, Nusa Tenggara, dan Papua. Ringkasan kawasan lindung ada di <a href="peta-habitat.html#profil-wilayah">Profil Wilayah</a>, dan pengelompokan habitat di <a href="ekosistem.html">panduan ekosistem</a>.</p>
+          <a class="text-link method-card-link" href="peta-habitat.html">Lihat sebaran di Peta Habitat </a>
+        </article>
+
+        <article class="method-card" data-reveal style="--i:2">
+          <div class="method-card-head">
+            <span class="method-index" aria-hidden="true">03</span>
+            
+          </div>
+          <h3 class="method-card-title">Populasi &amp; Tren</h3>
+          <p class="method-card-desc">Angka populasi adalah <strong>estimasi indikatif</strong> — bukan kutipan sensus atau penilaian terbaru. Tahun estimasi ditampilkan bila tersedia di data (mis. Badak Jawa, estimasi 2024); bila tidak, kami menyatakannya belum tercantum. Arah tren diringkas menjadi empat label:</p>
+          <ul class="method-trend-list" aria-label="Sebaran label tren populasi di katalog">
+            <li class="trend-pill is-down">Menurun <strong data-method-stat="trend-menurun">54</strong></li>
+            <li class="trend-pill is-up">Meningkat <strong data-method-stat="trend-meningkat">2</strong></li>
+            <li class="trend-pill is-stable">Stabil <strong data-method-stat="trend-stabil">2</strong></li>
+            <li class="trend-pill is-unknown">Tidak diketahui <strong data-method-stat="trend-unknown">2</strong></li>
+          </ul>
+          <p class="method-card-meta">Tahun estimasi tercantum untuk <strong data-method-stat="year-known">1</strong> dari <span data-method-stat="total">60</span> satwa; <strong data-method-stat="year-unknown">59</strong> lainnya ditandai belum tercantum.</p>
+        </article>
+
+        <article class="method-card" data-reveal style="--i:3">
+          <div class="method-card-head">
+            <span class="method-index" aria-hidden="true">04</span>
+            
+          </div>
+          <h3 class="method-card-title">Foto, Kredit &amp; Lisensi</h3>
+          <p class="method-card-desc">Kredit fotografer hanya dicantumkan bila tercatat pada metadata berkas gambar. Lisensi penggunaan ulang seluruh foto belum terverifikasi; arsip gambar situs demo ini bukan kumpulan foto berlisensi terbuka.</p>
+          <p class="method-card-meta">Kredit tercatat untuk <strong data-method-stat="credits-known">5</strong> dari <span data-method-stat="total">60</span> foto satwa; <strong data-method-stat="credits-unknown">55</strong> lainnya belum tercatat. Merasa berhak atas salah satu foto? Tulis ke <a href="mailto:halo@nusantarafauna.id">halo@nusantarafauna.id</a>.</p>
+          <a class="text-link method-card-link" href="#kredit-foto">Lihat daftar kredit foto </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="sumber-utama" aria-labelledby="sources-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Rujukan Resmi</p>
+          <h2 class="section-title" id="sources-title">Basis Data &amp; Sumber Utama</h2>
+        </div>
+        <p class="section-lead">Enam sumber acuan untuk status konservasi, perdagangan internasional, perlindungan nasional, dan verifikasi taksonomi di seluruh situs.</p>
+      </div>
+      <div class="source-grid" id="method-sources">
+        <noscript>
+          <p class="empty-text">Aktifkan JavaScript untuk melihat daftar basis data rujukan beserta tautannya: IUCN Red List (iucnredlist.org), CITES Species+ (speciesplus.net), Ditjen KSDAE KLHK (ksdae.menlhk.go.id), Mammal Diversity Database (mammaldiversity.org), IOC World Bird List (worldbirdnames.org), dan The Reptile Database (reptile-database.reptarium.cz).</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section id="kredit-foto" aria-labelledby="credit-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Atribusi Gambar</p>
+          <h2 class="section-title" id="credit-title">Kredit &amp; Lisensi Foto</h2>
+        </div>
+        <p class="section-lead" id="photo-credit-summary">Kredit hanya dicantumkan untuk foto yang metadatanya memuat nama fotografer. Pilih kartu untuk membuka profil satwa terkait.</p>
+      </div>
+      <div class="photo-credit-grid" id="photo-credit-list">
+        <noscript>
+          <p class="empty-text">Aktifkan JavaScript untuk melihat daftar kredit foto yang tercatat pada metadata berkas gambar.</p>
+        </noscript>
+      </div>
+      <div class="ref-note method-credit-note">
+        
+        <p><strong>Catatan lisensi:</strong> status lisensi penggunaan ulang seluruh foto di situs demo ini belum terverifikasi. Kredit di atas bersumber dari metadata hak cipta pada berkas gambar dan bukan pernyataan lisensi terbuka. Hubungi <a href="mailto:halo@nusantarafauna.id">halo@nusantarafauna.id</a> untuk koreksi atribusi.</p>
+      </div>
+    </section>
+
+    <section id="direktori-rujukan" aria-labelledby="directory-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Indeks Rujukan</p>
+          <h2 class="section-title" id="directory-title">Direktori Rujukan per Satwa</h2>
+        </div>
+        <p class="section-lead">Tautan resmi untuk memeriksa status IUCN, Appendiks CITES, perlindungan KLHK, taksonomi, dan literatur ilmiah setiap spesies. Buka kelompok untuk melihat daftar.</p>
+      </div>
+      <p class="ref-legend"><strong>Keterangan:</strong> IUCN (status global) · CITES Species+ (perdagangan internasional) · KLHK KSDAE (perlindungan nasional) · MDD / IOC / Reptile DB (basis data taksonomi) · Google Scholar (pencarian literatur ilmiah). Semua tautan terbuka di tab baru.</p>
+      <div class="ref-directory" id="species-reference-directory">
+        <noscript>
+          <p class="empty-text">Aktifkan JavaScript untuk menjelajahi direktori rujukan 60 satwa endemik.</p>
+        </noscript>
+      </div>
+    </section>
+
+    <section id="batas-data" aria-labelledby="limits-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Batas Penggunaan</p>
+          <h2 class="section-title" id="limits-title">Disclaimer &amp; Cara Mengutip</h2>
+        </div>
+        <p class="section-lead">Gunakan situs ini sebagai pintu masuk edukasi, lalu verifikasi ke sumber resmi sebelum dikutip untuk karya ilmiah atau kebijakan.</p>
+      </div>
+      <div class="method-limits-grid">
+        <div class="method-disclaimer" data-reveal style="--i:0">
+          <h3 class="method-limits-title">Disclaimer Data</h3>
+          <p id="method-disclaimer-text">Kategori status konservasi di situs ini mengikuti kerangka IUCN Red List (Kritis ≈ Critically Endangered, Terancam ≈ Endangered, Rentan ≈ Vulnerable) yang disederhanakan untuk tujuan edukasi. Angka populasi, tren, dan tahun data bersifat indikatif — bukan kutipan sensus atau penilaian terbaru. Selalu rujuk IUCN Red List, CITES Species+, dan Ditjen KSDAE untuk data resmi.</p>
+          <ul class="method-limits-list">
+            <li><span>Status konservasi dapat berubah setiap kali IUCN, KLHK, atau CITES memperbarui penilaian.</span></li>
+            <li><span>Angka populasi dan tren bersifat indikatif; tahun estimasi hanya dicantumkan jika tersedia.</span></li>
+            <li><span>Kredit dan lisensi foto mengikuti metadata berkas; lisensi penggunaan ulang belum terverifikasi.</span></li>
+            <li><span>Situs ini adalah prototipe edukasi/demo dan bukan penerbit penilaian resmi.</span></li>
+          </ul>
+        </div>
+        <div class="method-cite" data-reveal style="--i:1">
+          <h3 class="method-limits-title">Cara Mengutip</h3>
+          <p>Untuk menyebut situs ini dalam tulisan non-akademik, gunakan format berikut:</p>
+          <blockquote class="cite-box" id="method-citation">NusantaraFauna. (2026). <em>Profil Spesies: Orangutan Kalimantan (Pongo pygmaeus)</em>. Ensiklopedia Satwa Endemik Indonesia, versi 2.2. Diakses 17 Desember 2026.</blockquote>
+          <p class="method-cite-note">Untuk publikasi akademik atau kebijakan, kutip langsung sumber primer: penilaian IUCN Red List, CITES Species+, peraturan KLHK, dan artikel jurnal yang dirujuk.</p>
+          <p class="method-cite-contact">Menemukan kekeliruan atau ingin mengirim koreksi data? <a href="mailto:riset@nusantarafauna.id">riset@nusantarafauna.id</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+          <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+        </a>
+        <p class="footer-copy">© 2026 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.</p>
+        <p class="footer-meta">Terakhir diperbarui 17 Desember 2026 · v2.2</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a class="footer-link" href="index.html">Jelajahi</a>
+        <a class="footer-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="footer-link" href="ekosistem.html">Ekosistem</a>
+        <a class="footer-link" href="konservasi.html">Konservasi</a>
+        <a class="footer-link" href="donasi.html">Donasi</a>
+        <a class="footer-link active" href="metodologi.html" aria-current="page">Metodologi &amp; Sumber</a>
+        <button class="footer-link" type="button" data-info-modal="about">Tentang Kami</button>
+        <button class="footer-link" type="button" data-info-modal="contact">Kontak</button>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+</body>
+</html>

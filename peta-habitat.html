@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Peta Habitat — NusantaraFauna</title>
+  <meta name="description" content="Jelajahi peta sebaran habitat dan jenis hewan endemik di setiap pulau Indonesia, dari hutan hujan Sumatra hingga pegunungan Papua, lengkap dengan status konservasi tiap kawasan.">
+  <meta name="theme-color" content="#122620">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');if(!('startViewTransition' in document))document.documentElement.classList.add('no-vt');</script>
+  <script src="assets/js/species-profiles.js" defer></script>
+  <script src="assets/js/references.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/regions-ecosystems.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="map">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+        <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Jelajahi</a>
+        <a class="nav-link active" href="peta-habitat.html" aria-current="page">Peta Habitat</a>
+        <a class="nav-link" href="konservasi.html">Konservasi</a>
+        <a class="nav-link" href="donasi.html">Donasi</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-search">
+          <div class="search-field" data-search>
+            
+            <input class="search-input" id="header-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="header-search-results" aria-autocomplete="list">
+            <div class="search-dropdown" id="header-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"><span data-menu-label>Menu</span></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Navigasi seluler">
+        <a class="mobile-nav-link" href="index.html">Jelajahi </a>
+        <a class="mobile-nav-link active" href="peta-habitat.html" aria-current="page">Peta Habitat </a>
+        <a class="mobile-nav-link" href="ekosistem.html">Ekosistem </a>
+        <a class="mobile-nav-link" href="konservasi.html">Konservasi </a>
+        <a class="mobile-nav-link" href="donasi.html">Donasi </a>
+      </nav>
+      <div class="mobile-search">
+        <div class="search-field" data-search>
+          
+          <input class="search-input" id="mobile-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="mobile-search-results" aria-autocomplete="list">
+          <div class="search-dropdown" id="mobile-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-main container">
+    <header class="page-heading">
+      <h1 class="page-title">Peta Sebaran Habitat Nusantara</h1>
+      <p class="page-lead">Jelajahi ekosistem asli dan ragam jenis hewan endemik di setiap pulau, dari hutan hujan Sumatra hingga pegunungan Papua.</p>
+    </header>
+
+    <section aria-label="Filter ekosistem dan status konservasi">
+      <div class="map-toolbar">
+        <div class="pill-row" id="ecosystem-filters" role="group" aria-label="Filter ekosistem">
+          <button class="eco-pill active" type="button" data-ecosystem="Semua Ekosistem" aria-pressed="true">Semua Ekosistem</button>
+          <button class="eco-pill" type="button" data-ecosystem="Hutan Hujan Tropis" aria-pressed="false">Hutan Hujan Tropis</button>
+          <button class="eco-pill" type="button" data-ecosystem="Sabana &amp; Padang Rumput" aria-pressed="false">Sabana &amp; Padang Rumput</button>
+          <button class="eco-pill" type="button" data-ecosystem="Pegunungan" aria-pressed="false">Pegunungan</button>
+          <button class="eco-pill" type="button" data-ecosystem="Lahan Basah &amp; Mangrove" aria-pressed="false">Lahan Basah &amp; Mangrove</button>
+        </div>
+        <div class="map-status-wrap">
+          <select class="map-status-select" id="status-filter" aria-label="Filter status konservasi">
+            <option value="all">Semua Status Konservasi</option>
+            <option value="Kritis">Kritis (CR)</option>
+            <option value="Terancam">Terancam (EN)</option>
+            <option value="Rentan">Rentan (VU)</option>
+          </select>
+          
+        </div>
+      </div>
+    </section>
+
+    <section class="map-layout" aria-label="Peta habitat dan detail kawasan" data-reveal>
+      <div class="map-panel">
+        <div class="map-panel-head">
+          <div class="legend">
+            <span class="legend-item"><span class="legend-dot critical"></span>Prioritas Konservasi Kritis</span>
+            <span class="legend-item"><span class="legend-dot protected"></span>Kawasan Lindung Utama</span>
+          </div>
+          <span class="map-hint">Klik pin lokasi untuk melihat detail</span>
+        </div>
+        <div class="map-stage" id="map-stage">
+          <img src="assets/images/map-indonesia-crop.jpg" alt="Peta Kepulauan Indonesia dari Sumatra hingga Papua dengan penanda lokasi kawasan konservasi" width="1408" height="660" fetchpriority="high">
+        </div>
+      </div>
+      <aside class="map-detail" id="habitat-detail-panel" aria-label="Detail kawasan terpilih" aria-live="polite">
+        <noscript>
+          <p class="empty-text">Aktifkan JavaScript untuk melihat detail kawasan pada peta.</p>
+        </noscript>
+      </aside>
+    </section>
+
+    <section class="eco-bridge" aria-labelledby="eco-bridge-title" data-reveal>
+      <div class="eco-bridge-copy">
+        <p class="eyebrow">Lensa Ekosistem</p>
+        <h2 class="eco-bridge-title" id="eco-bridge-title">Empat Ekosistem Utama Nusantara</h2>
+        <p class="eco-bridge-lead">Pil di atas memilah kawasan berdasarkan ekosistem utama. Buka panduan tiap ekosistem untuk memahami ciri, sebaran wilayah, satwa ikonik, ancaman, dan program terkait.</p>
+      </div>
+      <div class="eco-bridge-grid">
+        <a class="eco-bridge-card" href="ekosistem.html#hutan-hujan-tropis">
+          <span class="eco-bridge-index" aria-hidden="true">01</span>
+          <span class="eco-bridge-body">
+            <span class="eco-bridge-name">Hutan Hujan Tropis</span>
+            <span class="eco-bridge-tag">Kanopi raksasa &amp; penyimpan karbon</span>
+          </span>
+          
+        </a>
+        <a class="eco-bridge-card" href="ekosistem.html#sabana-padang-rumput">
+          <span class="eco-bridge-index" aria-hidden="true">02</span>
+          <span class="eco-bridge-body">
+            <span class="eco-bridge-name">Sabana &amp; Padang Rumput</span>
+            <span class="eco-bridge-tag">Terbuka, kering, penuh kejutan</span>
+          </span>
+          
+        </a>
+        <a class="eco-bridge-card" href="ekosistem.html#pegunungan">
+          <span class="eco-bridge-index" aria-hidden="true">03</span>
+          <span class="eco-bridge-body">
+            <span class="eco-bridge-name">Pegunungan</span>
+            <span class="eco-bridge-tag">Hutan awan &amp; pulau di langit</span>
+          </span>
+          
+        </a>
+        <a class="eco-bridge-card" href="ekosistem.html#lahan-basah-mangrove">
+          <span class="eco-bridge-index" aria-hidden="true">04</span>
+          <span class="eco-bridge-body">
+            <span class="eco-bridge-name">Lahan Basah &amp; Mangrove</span>
+            <span class="eco-bridge-tag">Titik temu air tawar &amp; laut</span>
+          </span>
+          
+        </a>
+      </div>
+    </section>
+
+    <section class="island-explorer" id="island-explorer" aria-labelledby="island-explorer-title" data-reveal>
+      <div class="section-head island-explorer-head">
+        <div class="island-explorer-intro">
+          <p class="eyebrow">Ensiklopedia per Pulau</p>
+          <h2 class="section-title" id="island-explorer-title">Jenis Hewan di Setiap Pulau</h2>
+          <p class="section-lead">Pilih pulau untuk melihat ragam mamalia, burung, dan reptil khas yang hidup di habitat aslinya.</p>
+        </div>
+        <a class="text-link" id="island-catalog-link" href="index.html?region=Sumatra">Buka katalog Pulau Sumatra </a>
+      </div>
+      <div class="island-tabs" id="island-tabs" role="tablist" aria-label="Pilih pulau"></div>
+      <div class="island-panel" id="island-panel" role="tabpanel" aria-labelledby="island-tab-sumatra" aria-live="polite"></div>
+      <noscript>
+        <p class="empty-text">Aktifkan JavaScript untuk menjelajahi jenis hewan di setiap pulau.</p>
+      </noscript>
+    </section>
+
+    <section class="region-profiles" id="profil-wilayah" aria-labelledby="region-profiles-title" data-reveal>
+      <div class="section-head region-profiles-head">
+        <div class="region-profiles-intro">
+          <p class="eyebrow">Profil Wilayah &amp; Kawasan Lindung</p>
+          <h2 class="section-title" id="region-profiles-title">Enam Wilayah, Beragam Benteng Konservasi</h2>
+          <p class="section-lead">Kenali luas indikatif, ekosistem khas, taman nasional utama, ancaman, dan program konservasi yang bekerja di setiap wilayah kepulauan.</p>
+        </div>
+        <p class="region-figure-note"><span>Luas daratan dan jumlah provinsi adalah perkiraan indikatif yang dapat berbeda antar sumber.</span></p>
+      </div>
+      <div class="region-profile-tabs" id="region-profile-tabs" role="tablist" aria-label="Pilih wilayah untuk profil kawasan"></div>
+      <div class="region-profile-panel" id="region-profile-panel" role="tabpanel" aria-live="polite">
+        <noscript>
+          <p class="empty-text">Aktifkan JavaScript untuk membuka profil wilayah interaktif. Ringkasan enam wilayah: Sumatra (10 provinsi), Jawa (6 provinsi), Kalimantan (5 provinsi), Sulawesi (6 provinsi), Nusa Tenggara (3 provinsi), dan Papua (6 provinsi) — masing-masing dengan ekosistem khas, taman nasional utama, ancaman, program terkait, dan sepuluh satwa endemik pilihan.</p>
+        </noscript>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+          <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+        </a>
+        <p class="footer-copy">© 2026 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.</p>
+        <p class="footer-meta">Terakhir diperbarui 17 Desember 2026 · v2.2</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a class="footer-link" href="index.html">Jelajahi</a>
+        <a class="footer-link active" href="peta-habitat.html" aria-current="page">Peta Habitat</a>
+        <a class="footer-link" href="ekosistem.html">Ekosistem</a>
+        <a class="footer-link" href="konservasi.html">Konservasi</a>
+        <a class="footer-link" href="donasi.html">Donasi</a>
+        <a class="footer-link" href="metodologi.html">Metodologi &amp; Sumber</a>
+        <button class="footer-link" type="button" data-info-modal="about">Tentang Kami</button>
+        <button class="footer-link" type="button" data-info-modal="contact">Kontak</button>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+</body>
+</html>

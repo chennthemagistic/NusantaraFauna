@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Donasi — NusantaraFauna</title>
+  <meta name="description" content="Simulasi layanan donasi NusantaraFauna: pilih program konservasi, lihat perkiraan alokasi indikatif 80/12/8, dan pahami batasan mode demo sebelum mendukung pelestarian satwa endemik Indonesia.">
+  <meta name="theme-color" content="#122620">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');if(!('startViewTransition' in document))document.documentElement.classList.add('no-vt');</script>
+  <script src="assets/js/species-profiles.js" defer></script>
+  <script src="assets/js/references.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/regions-ecosystems.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="donate">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+        <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Jelajahi</a>
+        <a class="nav-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="nav-link" href="konservasi.html">Konservasi</a>
+        <a class="nav-link active" href="donasi.html" aria-current="page">Donasi</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-search">
+          <div class="search-field" data-search>
+            
+            <input class="search-input" id="header-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="header-search-results" aria-autocomplete="list">
+            <div class="search-dropdown" id="header-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"><span data-menu-label>Menu</span></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Navigasi seluler">
+        <a class="mobile-nav-link" href="index.html">Jelajahi </a>
+        <a class="mobile-nav-link" href="peta-habitat.html">Peta Habitat </a>
+        <a class="mobile-nav-link" href="ekosistem.html">Ekosistem </a>
+        <a class="mobile-nav-link" href="konservasi.html">Konservasi </a>
+        <a class="mobile-nav-link active" href="donasi.html" aria-current="page">Donasi </a>
+      </nav>
+      <div class="mobile-search">
+        <div class="search-field" data-search>
+          
+          <input class="search-input" id="mobile-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="mobile-search-results" aria-autocomplete="list">
+          <div class="search-dropdown" id="mobile-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-main donate-main container">
+    <div class="donate-layout">
+      <div class="donate-left">
+        <section class="donate-intro" aria-labelledby="donate-title">
+          <span class="soft-badge">Simulasi Layanan Donasi · Mode Demo</span>
+          <h1 class="donate-title" id="donate-title">Jadilah Bagian dari Pelestarian Satwa Nusantara</h1>
+          <p class="donate-lead">Setiap donasi dirancang untuk membantu melindungi habitat alami, mendanai patroli anti-perburuan, dan merawat satwa endemik Indonesia yang terancam punah. Pelajari rincian program, perkiraan alokasi, dan batasan simulasi di halaman ini.</p>
+          <div class="demo-notice" role="note">
+            
+            <p><strong>Mode demo.</strong> Formulir di halaman ini hanya simulasi: tidak ada pembayaran nyata, nomor rekening, atau email yang dikirim, dan data yang Anda ketik tidak disimpan di server. <a href="#kebijakan-donasi">Baca kebijakan simulasi</a>.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="program-pick-title">
+          <div class="donate-subhead">
+            <h2 id="program-pick-title">Pilih Program Konservasi</h2>
+            <span>Pilih salah satu fokus</span>
+          </div>
+          <div class="donate-program-list" id="program-list" role="group" aria-label="Pilihan program konservasi">
+            <noscript>
+              <p class="empty-text">Aktifkan JavaScript untuk memilih program konservasi.</p>
+            </noscript>
+          </div>
+          <div class="donation-detail" id="donation-program-detail" hidden></div>
+          <noscript>
+            <p class="empty-text">Aktifkan JavaScript untuk melihat rincian program terpilih.</p>
+          </noscript>
+        </section>
+
+        <section class="transparency-card" aria-labelledby="transparency-title" data-reveal>
+          <div class="transparency-head">
+            <div>
+              <h2 id="transparency-title">Transparansi Penggunaan Dana</h2>
+              <p>Target alokasi indikatif yang dipakai untuk setiap donasi: 80% lapangan &amp; habitat, 12% riset &amp; edukasi, 8% operasional. Angka ini adalah asumsi perencanaan, bukan laporan keuangan teraudit.</p>
+            </div>
+            
+          </div>
+          <div class="stacked-bar" role="img" aria-label="Grafik alokasi dana: 80% Lapangan dan Habitat, 12% Riset dan Edukasi, 8% Operasional">
+            <div class="stacked-bar-fill">
+              <div class="stacked-primary" title="80% Lapangan &amp; Habitat"></div>
+              <div class="stacked-accent" title="12% Riset &amp; Edukasi"></div>
+              <div class="stacked-soft" title="8% Operasional"></div>
+            </div>
+          </div>
+          <div class="legend-list">
+            <div class="legend-entry">
+              <span class="legend-swatch primary" aria-hidden="true"></span>
+              <div>
+                <div class="legend-value">80%</div>
+                <div class="legend-label">Lapangan &amp; Habitat</div>
+              </div>
+            </div>
+            <div class="legend-entry">
+              <span class="legend-swatch accent" aria-hidden="true"></span>
+              <div>
+                <div class="legend-value">12%</div>
+                <div class="legend-label">Riset &amp; Edukasi</div>
+              </div>
+            </div>
+            <div class="legend-entry">
+              <span class="legend-swatch soft" aria-hidden="true"></span>
+              <div>
+                <div class="legend-value">8%</div>
+                <div class="legend-label">Operasional</div>
+              </div>
+            </div>
+          </div>
+          <div class="transparency-notes">
+            <p><span><strong>Bukan hasil audit.</strong> Situs demo ini tidak memiliki rekening donasi, laporan keuangan, atau proses audit independen.</span></p>
+            <p><span><strong>Perhitungan indikatif.</strong> Nominal tiap kategori dibulatkan ke rupiah terdekat; sisa pembulatan dicatat pada komponen operasional.</span></p>
+          </div>
+        </section>
+      </div>
+
+      <aside class="donate-aside" aria-label="Formulir donasi">
+        <form class="donate-form" id="donation-form" novalidate>
+          <div>
+            <p class="form-eyebrow">Formulir Donasi · Simulasi</p>
+            <h2 class="form-title" id="selected-program-title">Adopsi Simbolis Harimau Sumatra</h2>
+          </div>
+
+          <div>
+            <p class="form-label" id="freq-label">Frekuensi Donasi</p>
+            <div class="segmented-toggle" role="group" aria-labelledby="freq-label">
+              <button class="freq-btn active" type="button" data-freq="Sekali" aria-pressed="true">Sekali</button>
+              <button class="freq-btn" type="button" data-freq="Bulanan" aria-pressed="false">Bulanan</button>
+            </div>
+          </div>
+
+          <div>
+            <p class="form-label" id="amount-label">Pilih Nominal</p>
+            <div class="amount-grid" role="group" aria-labelledby="amount-label">
+              <button class="amount-btn" type="button" data-amount="50000" aria-pressed="false">Rp 50.000</button>
+              <button class="amount-btn active" type="button" data-amount="150000" aria-pressed="true">Rp 150.000</button>
+              <button class="amount-btn" type="button" data-amount="500000" aria-pressed="false">Rp 500.000</button>
+              <button class="amount-btn" type="button" data-amount="1000000" aria-pressed="false">Rp 1.000.000</button>
+            </div>
+            <div class="amount-custom">
+              <label class="sr-only" for="custom-amount">Nominal donasi lainnya (Rupiah)</label>
+              <span class="amount-prefix" aria-hidden="true">Rp</span>
+              <input class="text-input" id="custom-amount" name="amount" type="number" inputmode="numeric" min="10000" step="5000" value="150000" placeholder="Nominal lainnya" aria-describedby="amount-error">
+            </div>
+            <p class="field-error" id="amount-error" role="alert"></p>
+          </div>
+
+          <div class="allocation-preview" id="allocation-preview" aria-labelledby="allocation-preview-label" hidden>
+            <div class="allocation-preview-head">
+              <span class="allocation-preview-label" id="allocation-preview-label">Perkiraan alokasi</span>
+              <span class="allocation-preview-total" id="allocation-preview-total">Rp 150.000 · sekali</span>
+            </div>
+            <dl class="allocation-preview-grid">
+              <div class="allocation-preview-item">
+                <dt>Lapangan &amp; Habitat · 80%</dt>
+                <dd id="allocation-field">Rp 120.000</dd>
+              </div>
+              <div class="allocation-preview-item">
+                <dt>Riset &amp; Edukasi · 12%</dt>
+                <dd id="allocation-research">Rp 18.000</dd>
+              </div>
+              <div class="allocation-preview-item">
+                <dt>Operasional · 8%</dt>
+                <dd id="allocation-ops">Rp 12.000</dd>
+              </div>
+            </dl>
+            <p class="allocation-preview-note">Perkiraan indikatif dari nominal di atas — bukan bukti penyaluran atau laporan teraudit.</p>
+          </div>
+
+          <div class="donate-identity">
+            <div>
+              <label class="form-label" for="donor-name">Nama Lengkap</label>
+              <input class="text-input" id="donor-name" name="name" type="text" placeholder="Masukkan nama Anda" autocomplete="name" required aria-describedby="name-error">
+              <p class="field-error" id="name-error" role="alert"></p>
+            </div>
+            <div>
+              <label class="form-label" for="donor-email">Alamat Email</label>
+              <input class="text-input" id="donor-email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required aria-describedby="email-error">
+              <p class="field-error" id="email-error" role="alert"></p>
+            </div>
+          </div>
+
+          <button class="submit-btn" id="submit-btn" type="submit">
+            <span class="submit-label">Donasi Sekarang</span>
+            
+          </button>
+
+          <div class="form-feedback" id="donation-feedback" role="status" aria-live="polite" hidden>
+            
+            <p id="feedback-text"></p>
+          </div>
+
+          <div class="donation-receipt" id="donation-receipt" hidden>
+            <div class="receipt-head">
+              <div>
+                <p class="receipt-eyebrow">Ringkasan simulasi donasi</p>
+                <p class="receipt-ref">Ref. <strong id="receipt-ref">NF-DEMO-000000</strong></p>
+              </div>
+              <span class="receipt-tag">Demo · bukan bukti bayar</span>
+            </div>
+            <dl class="receipt-grid">
+              <div class="receipt-row receipt-row-wide">
+                <dt>Donatur</dt>
+                <dd id="receipt-name">—</dd>
+              </div>
+              <div class="receipt-row receipt-row-wide">
+                <dt>Program</dt>
+                <dd id="receipt-program">—</dd>
+              </div>
+              <div class="receipt-row">
+                <dt>Frekuensi</dt>
+                <dd id="receipt-freq">—</dd>
+              </div>
+              <div class="receipt-row">
+                <dt>Nominal</dt>
+                <dd id="receipt-amount">—</dd>
+              </div>
+            </dl>
+            <p class="receipt-alloc-label">Perkiraan alokasi</p>
+            <ul class="receipt-alloc-list" id="receipt-alloc-list"></ul>
+            <div class="receipt-actions">
+              <button class="receipt-copy" id="receipt-copy" type="button"><span>Salin ringkasan</span></button>
+              <span class="receipt-copy-status" id="receipt-copy-status" role="status" aria-live="polite"></span>
+            </div>
+            <p class="receipt-footnote">Simulasi demo: tidak ada pembayaran nyata, email tidak dikirim, dan data tidak disimpan.</p>
+          </div>
+
+          <p class="trust-note">
+            
+            <span>Mode demo: tidak ada pembayaran nyata, email tidak dikirim, dan data tidak disimpan di server.</span>
+          </p>
+        </form>
+      </aside>
+    </div>
+
+    <div class="donate-trust">
+      <section class="donate-trust-section" id="layanan-donatur" aria-labelledby="layanan-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Layanan &amp; Kepercayaan</p>
+            <h2 class="section-title" id="layanan-title">Layanan Donatur, dari Memilih hingga Ringkasan</h2>
+          </div>
+          <p class="section-lead">Kami berusaha menjelaskan apa yang Anda dukung sebelum, saat, dan setelah mengisi formulir — termasuk layanan yang belum tersedia dalam mode demo.</p>
+        </div>
+        <div class="donor-service-grid">
+          <article class="donor-service-card" data-reveal style="--i:0">
+            <div class="donor-service-top">
+              
+              <span class="donor-service-step" aria-hidden="true">01</span>
+            </div>
+            <h3 class="donor-service-title">Rincian sebelum mengisi</h3>
+            <p class="donor-service-text">Setiap program menjelaskan lokasi kegiatan, fokus kerja, empat kegiatan yang didanai, dan catatan keterbatasannya. Anda juga dapat membuka profil wilayah, program konservasi terkait, dan spesies yang terdampak.</p>
+          </article>
+          <article class="donor-service-card" data-reveal style="--i:1">
+            <div class="donor-service-top">
+              
+              <span class="donor-service-step" aria-hidden="true">02</span>
+            </div>
+            <h3 class="donor-service-title">Perkiraan alokasi transparan</h3>
+            <p class="donor-service-text">Saat nominal atau frekuensi diubah, formulir menghitung pembagian indikatif 80% lapangan &amp; habitat, 12% riset &amp; edukasi, dan 8% operasional. Hasilnya tampil sebelum Anda menekan tombol donasi.</p>
+          </article>
+          <article class="donor-service-card" data-reveal style="--i:2">
+            <div class="donor-service-top">
+              
+              <span class="donor-service-step" aria-hidden="true">03</span>
+            </div>
+            <h3 class="donor-service-title">Ringkasan yang dapat disalin</h3>
+            <p class="donor-service-text">Setelah simulasi diproses, layar menampilkan ringkasan berisi nomor referensi demo, program, frekuensi, nominal, dan perkiraan alokasi. Ringkasan dapat disalin untuk catatan pribadi — bukan bukti pembayaran.</p>
+          </article>
+          <article class="donor-service-card" data-reveal style="--i:3">
+            <div class="donor-service-top">
+              
+              <span class="donor-service-step" aria-hidden="true">04</span>
+            </div>
+            <h3 class="donor-service-title">Kanal bantuan yang jujur</h3>
+            <p class="donor-service-text">Pertanyaan tentang program atau alokasi dapat dikirim ke <a href="mailto:donasi@nusantarafauna.id">donasi@nusantarafauna.id</a> pada Senin–Jumat, 09.00–17.00 WIB. Alamat surel dan jam layanan ini ilustratif untuk prototipe; belum ada layanan donasi resmi yang beroperasi.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="donate-trust-section" id="kebijakan-donasi" aria-labelledby="kebijakan-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Kebijakan Simulasi</p>
+            <h2 class="section-title" id="kebijakan-title">Batas Layanan &amp; Ketentuan Donasi Demo</h2>
+          </div>
+          <p class="section-lead">Enam hal yang perlu Anda ketahui sebelum memasukkan data ke formulir. Ketentuan ini berlaku untuk prototipe, bukan untuk transaksi sungguhan.</p>
+        </div>
+        <div class="donate-policy-grid">
+          <article class="policy-card" data-reveal style="--i:0">
+            <div class="policy-card-head">
+              
+              <h3 class="policy-title">Tidak ada transaksi nyata</h3>
+            </div>
+            <p>Formulir tidak terhubung ke payment gateway, bank, atau dompet digital. Tidak ada dana yang ditarik dari rekening Anda, dan halaman ini tidak menampilkan nomor rekening tujuan.</p>
+          </article>
+          <article class="policy-card" data-reveal style="--i:1">
+            <div class="policy-card-head">
+              
+              <h3 class="policy-title">Tidak ada email atau sertifikat</h3>
+            </div>
+            <p>Alamat email hanya diperiksa formatnya di peramban. Sistem demo tidak mengirim konfirmasi, kuitansi, atau sertifikat ke email tersebut.</p>
+          </article>
+          <article class="policy-card" data-reveal style="--i:2">
+            <div class="policy-card-head">
+              
+              <h3 class="policy-title">Donasi bulanan tidak menagih berulang</h3>
+            </div>
+            <p>Pilihan “Bulanan” hanya mengubah label ringkasan dan tampilan perkiraan. Tidak ada langganan, autodebet, atau tagihan berikutnya yang dibuat.</p>
+          </article>
+          <article class="policy-card" data-reveal style="--i:3">
+            <div class="policy-card-head">
+              
+              <h3 class="policy-title">Pembatalan &amp; pengembalian dana</h3>
+            </div>
+            <p>Karena tidak ada dana yang berpindah, tidak ada transaksi yang perlu dibatalkan atau dikembalikan. Pada layanan nyata, kebijakan pembatalan dan pengembalian dana sebaiknya dijelaskan sebelum pembayaran.</p>
+          </article>
+          <article class="policy-card" data-reveal style="--i:4">
+            <div class="policy-card-head">
+              
+              <h3 class="policy-title">Data tidak disimpan</h3>
+            </div>
+            <p>Nama, email, dan nominal yang Anda ketik diproses di peramban untuk menampilkan ringkasan dan tidak dikirim ke server. Hindari memasukkan data pribadi sensitif atau data pembayaran sungguhan.</p>
+          </article>
+          <article class="policy-card" data-reveal style="--i:5">
+            <div class="policy-card-head">
+              
+              <h3 class="policy-title">Bukan data resmi</h3>
+            </div>
+            <p>Status konservasi, angka populasi, dan capaian program di situs ini bersifat indikatif untuk edukasi, bukan laporan resmi. Baca <a href="metodologi.html#batas-data">batas data &amp; disclaimer</a> sebelum mengutipnya.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="donate-trust-section" id="tanya-jawab" aria-labelledby="faq-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Tanya Jawab</p>
+            <h2 class="section-title" id="faq-title">Pertanyaan yang Sering Diajukan</h2>
+          </div>
+          <p class="section-lead">Jawaban singkat tentang simulasi, alokasi dana, data pribadi, dan hubungan tiap pilihan donasi dengan program konservasi di situs ini.</p>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" data-reveal="fade" style="--i:0" open>
+            <summary class="faq-question">
+              <span class="faq-question-text">Apakah donasi di halaman ini nyata?</span>
+              
+            </summary>
+            <div class="faq-answer">
+              <p>Tidak. Halaman ini adalah simulasi layanan donasi untuk prototipe edukasi. Tidak ada payment gateway, rekening donasi, penarikan dana, email konfirmasi, atau sertifikat. Ringkasan di akhir formulir hanya membantu Anda melihat bagaimana alur dan informasi ditampilkan.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal="fade" style="--i:1">
+            <summary class="faq-question">
+              <span class="faq-question-text">Dari mana angka alokasi 80%, 12%, dan 8%?</span>
+              
+            </summary>
+            <div class="faq-answer">
+              <p>Angka tersebut adalah target perencanaan indikatif yang dipakai konsisten di situs ini: 80% untuk lapangan &amp; habitat, 12% untuk riset &amp; edukasi, dan 8% untuk operasional. Perkiraan rupiah dihitung dari nominal Anda dengan pembulatan ke rupiah terdekat; sisa pembulatan dicatat pada komponen operasional. Angka ini bukan laporan keuangan atau hasil audit.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal="fade" style="--i:2">
+            <summary class="faq-question">
+              <span class="faq-question-text">Apakah saya akan menerima email atau sertifikat donasi?</span>
+              
+            </summary>
+            <div class="faq-answer">
+              <p>Tidak di mode demo ini. Kolom email hanya divalidasi formatnya di peramban dan tidak dikirim ke mana pun. Ringkasan setelah formulir diproses dapat Anda salin secara manual sebagai catatan simulasi; itu bukan bukti pembayaran atau sertifikat.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal="fade" style="--i:3">
+            <summary class="faq-question">
+              <span class="faq-question-text">Apa bedanya donasi sekali dan bulanan?</span>
+              
+            </summary>
+            <div class="faq-answer">
+              <p>Pilihan “Sekali” menandai komitmen satu kali, sedangkan “Bulanan” menandai perkiraan kontribusi per bulan. Di mode demo, keduanya hanya mengubah label ringkasan dan tampilan perkiraan; tidak ada penagihan berulang atau perjanjian autodebet.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal="fade" style="--i:4">
+            <summary class="faq-question">
+              <span class="faq-question-text">Bagaimana data yang saya ketik ditangani?</span>
+              
+            </summary>
+            <div class="faq-answer">
+              <p>Nama, email, dan nominal diproses di peramban oleh JavaScript halaman ini untuk validasi dan menampilkan ringkasan. Tidak ada permintaan jaringan yang mengirim data tersebut ke server, dan data tidak bertahan setelah halaman ditutup atau dimuat ulang. Hindari memasukkan informasi sensitif.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal="fade" style="--i:5">
+            <summary class="faq-question">
+              <span class="faq-question-text">Bagaimana pilihan donasi terhubung ke program konservasi?</span>
+              
+            </summary>
+            <div class="faq-answer">
+              <p>Tiga pilihan donasi dipetakan ke program konservasi di situs ini: Adopsi Simbolis Harimau Sumatra ke Patroli &amp; Koridor Harimau Sumatra, Restorasi Hutan Kalimantan ke Restorasi Koridor Orangutan Kalimantan, dan Dana Darurat ke seluruh program konservasi. Tautan ke detail program, profil wilayah, dan spesies terkait tersedia di rincian program terpilih.</p>
+            </div>
+          </details>
+          <details class="faq-item" data-reveal="fade" style="--i:6">
+            <summary class="faq-question">
+              <span class="faq-question-text">Ke mana saya dapat mengirim pertanyaan atau koreksi?</span>
+              
+            </summary>
+            <div class="faq-answer">
+              <p>Gunakan alamat ilustratif <a href="mailto:donasi@nusantarafauna.id">donasi@nusantarafauna.id</a> untuk pertanyaan seputar program donasi, <a href="mailto:halo@nusantarafauna.id">halo@nusantarafauna.id</a> untuk pertanyaan umum, atau <a href="mailto:riset@nusantarafauna.id">riset@nusantarafauna.id</a> untuk koreksi data. Alamat tersebut adalah bagian dari prototipe dan belum menjadi layanan resmi yang beroperasi.</p>
+            </div>
+          </details>
+        </div>
+        <div class="donate-trust-footnote" data-reveal="fade">
+          
+          <p><strong>Komitmen kami:</strong> tidak menampilkan klaim dampak, capaian, atau pengelolaan dana yang tidak dapat dipertanggungjawabkan. Metodologi, batas data, dan sumber yang dipakai situs ini dijelaskan di <a href="metodologi.html">Metodologi &amp; Sumber</a>.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+          <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+        </a>
+        <p class="footer-copy">© 2026 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.</p>
+        <p class="footer-meta">Terakhir diperbarui 17 Desember 2026 · v2.2</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a class="footer-link" href="index.html">Jelajahi</a>
+        <a class="footer-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="footer-link" href="ekosistem.html">Ekosistem</a>
+        <a class="footer-link" href="konservasi.html">Konservasi</a>
+        <a class="footer-link" href="donasi.html">Donasi</a>
+        <a class="footer-link" href="metodologi.html">Metodologi &amp; Sumber</a>
+        <button class="footer-link" type="button" data-info-modal="about">Tentang Kami</button>
+        <button class="footer-link" type="button" data-info-modal="contact">Kontak</button>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+</body>
+</html>

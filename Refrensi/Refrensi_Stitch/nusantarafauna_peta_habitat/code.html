@@ -1,0 +1,465 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Peta Habitat — NusantaraFauna</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&amp;family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-primary-container": "#798e86",
+            "charcoal-black": "#1A1D1C",
+            "on-secondary-fixed": "#341100",
+            "primary": "#000f0a",
+            "primary-fixed-dim": "#b5ccc2",
+            "pure-white": "#FFFFFF",
+            "surface-tint": "#4e635b",
+            "soft-stone": "#E5E7EB",
+            "error-container": "#ffdad6",
+            "inverse-surface": "#29322f",
+            "tertiary-fixed-dim": "#e5bdbb",
+            "outline-variant": "#c2c8c4",
+            "on-tertiary-container": "#a4817f",
+            "surface-variant": "#dae5e0",
+            "warm-ivory": "#F8F9F6",
+            "outline": "#727875",
+            "on-primary-fixed-variant": "#374b44",
+            "on-background": "#141d1a",
+            "on-surface": "#141d1a",
+            "on-primary": "#ffffff",
+            "background": "#f1fcf6",
+            "primary-container": "#122620",
+            "crimson-alert": "#B91C1C",
+            "secondary-fixed": "#ffdbcb",
+            "tertiary": "#190706",
+            "on-secondary": "#ffffff",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-highest": "#dae5e0",
+            "secondary-container": "#fe8d4e",
+            "primary-fixed": "#d1e8de",
+            "surface-dim": "#d2dcd7",
+            "on-tertiary-fixed-variant": "#5c403e",
+            "surface": "#f1fcf6",
+            "on-secondary-fixed-variant": "#783100",
+            "soft-amber": "#FEF3C7",
+            "secondary-fixed-dim": "#ffb691",
+            "amber-text": "#B45309",
+            "on-error": "#ffffff",
+            "on-primary-fixed": "#0b1f19",
+            "on-error-container": "#93000a",
+            "surface-bright": "#f1fcf6",
+            "on-surface-variant": "#424845",
+            "on-tertiary": "#ffffff",
+            "error": "#ba1a1a",
+            "inverse-primary": "#b5ccc2",
+            "surface-container-low": "#ecf6f1",
+            "on-secondary-container": "#6d2c00",
+            "tertiary-container": "#331c1b",
+            "tertiary-fixed": "#ffdad8",
+            "on-tertiary-fixed": "#2b1515",
+            "inverse-on-surface": "#e9f3ee",
+            "surface-container-high": "#e0ebe5",
+            "surface-container": "#e6f0eb",
+            "secondary": "#9d4405"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.25rem",
+            "lg": "0.5rem",
+            "xl": "0.75rem",
+            "full": "9999px"
+          },
+          "spacing": {
+            "space-xl": "2.5rem",
+            "space-lg": "1.5rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Playfair Display"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "body-sm-italic": ["Plus Jakarta Sans"],
+            "display-lg": ["Playfair Display"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "display-lg-mobile": ["Playfair Display"],
+            "headline-sm": ["Playfair Display"]
+          },
+          "fontSize": {
+            "headline-md": ["24px", { "lineHeight": "32px", "fontWeight": "700" }],
+            "headline-lg": ["32px", { "lineHeight": "40px", "fontWeight": "700" }],
+            "title-lg": ["18px", { "lineHeight": "24px", "fontWeight": "700" }],
+            "body-sm-italic": ["13px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "display-lg": ["56px", { "lineHeight": "64px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-md": ["13px", { "lineHeight": "18px", "fontWeight": "500" }],
+            "body-md": ["15px", { "lineHeight": "24px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-sm": ["12px", { "lineHeight": "16px", "fontWeight": "500" }],
+            "display-lg-mobile": ["36px", { "lineHeight": "42px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-sm": ["20px", { "lineHeight": "28px", "fontWeight": "700" }]
+          }
+        },
+      },
+    }
+  </script>
+<style>
+    @keyframes pulse-ring {
+      0% { transform: scale(0.95); opacity: 0.7; }
+      70% { transform: scale(1.6); opacity: 0; }
+      100% { transform: scale(1.6); opacity: 0; }
+    }
+    .pin-pulse::before {
+      content: '';
+      position: absolute;
+      inset: -4px;
+      border-radius: 9999px;
+      background-color: currentColor;
+      animation: pulse-ring 2.2s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+    }
+  </style>
+</head>
+<body class="bg-warm-ivory text-charcoal-black font-body-md antialiased min-h-screen flex flex-col">
+<header class="sticky top-0 z-50 w-full bg-pure-white shadow-sm">
+<div class="max-w-7xl mx-auto px-6 flex items-center justify-between h-20">
+<a class="font-headline-md text-headline-md font-bold text-charcoal-black tracking-tight flex items-center" href="#">
+        Nusantara<span class="text-secondary">Fauna</span>
+</a>
+<nav aria-label="Navigasi Utama" class="hidden md:flex items-center gap-8">
+<a class="font-label-md text-label-md text-charcoal-black hover:text-secondary transition-colors duration-200" href="#">Jelajahi</a>
+<a aria-current="page" class="font-label-md text-label-md text-secondary font-bold border-b-2 border-secondary pb-1 transition-colors duration-200" href="#">Peta Habitat</a>
+<a class="font-label-md text-label-md text-charcoal-black hover:text-secondary transition-colors duration-200" href="#">Konservasi</a>
+<a class="font-label-md text-label-md text-charcoal-black hover:text-secondary transition-colors duration-200" href="#">Donasi</a>
+</nav>
+<div class="flex items-center gap-3">
+<div class="hidden sm:flex items-center bg-surface-container rounded-lg px-3 py-2 w-56 lg:w-64">
+<span class="material-symbols-outlined text-on-surface-variant text-lg mr-2" data-icon="search">search</span>
+<input aria-label="Cari satwa atau habitat" class="bg-transparent border-none p-0 text-body-md font-body-md text-charcoal-black placeholder:text-on-surface-variant focus:ring-0 w-full" placeholder="Search" type="text"/>
+</div>
+<button aria-label="Buka menu" class="md:hidden p-2 rounded-lg text-charcoal-black hover:bg-surface-container transition-colors" id="mobile-menu-btn">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+</div>
+</div>
+<div class="hidden md:hidden bg-pure-white px-6 pb-6 pt-2 shadow-sm" id="mobile-menu">
+<div class="flex flex-col gap-4">
+<a class="font-label-md text-label-md text-charcoal-black py-1" href="#">Jelajahi</a>
+<a class="font-label-md text-label-md text-secondary font-bold py-1" href="#">Peta Habitat</a>
+<a class="font-label-md text-label-md text-charcoal-black py-1" href="#">Konservasi</a>
+<a class="font-label-md text-label-md text-charcoal-black py-1" href="#">Donasi</a>
+<div class="flex items-center bg-surface-container rounded-lg px-3 py-2 mt-2">
+<span class="material-symbols-outlined text-on-surface-variant text-lg mr-2" data-icon="search">search</span>
+<input class="bg-transparent border-none p-0 text-body-md font-body-md text-charcoal-black placeholder:text-on-surface-variant focus:ring-0 w-full" placeholder="Search" type="text"/>
+</div>
+</div>
+</div>
+</header>
+<main class="flex-1 w-full max-w-7xl mx-auto px-6 py-10">
+<section class="mb-8">
+<div class="max-w-3xl">
+<h1 class="font-headline-lg text-headline-lg md:font-display-lg md:text-display-lg text-charcoal-black mb-3">
+          Peta Sebaran Habitat Nusantara
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Jelajahi ekosistem asli satwa endemik dari hutan hujan Sumatra hingga pegunungan Papua.
+        </p>
+</div>
+</section>
+<section aria-label="Filter Ekosistem dan Status Konservasi" class="mb-6 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+<div class="flex items-center gap-2.5 overflow-x-auto pb-2 lg:pb-0" id="ecosystem-filters">
+<button class="ecosystem-pill shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-primary-container text-pure-white transition-all duration-200 active:scale-95" data-ecosystem="Semua Ekosistem">
+          Semua Ekosistem
+        </button>
+<button class="ecosystem-pill shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-pure-white border border-soft-stone text-charcoal-black hover:border-primary-container transition-all duration-200 active:scale-95" data-ecosystem="Hutan Hujan Tropis">
+          Hutan Hujan Tropis
+        </button>
+<button class="ecosystem-pill shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-pure-white border border-soft-stone text-charcoal-black hover:border-primary-container transition-all duration-200 active:scale-95" data-ecosystem="Sabana &amp; Padang Rumput">
+          Sabana &amp; Padang Rumput
+        </button>
+<button class="ecosystem-pill shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-pure-white border border-soft-stone text-charcoal-black hover:border-primary-container transition-all duration-200 active:scale-95" data-ecosystem="Pegunungan">
+          Pegunungan
+        </button>
+<button class="ecosystem-pill shrink-0 px-4 py-2 rounded-full font-label-md text-label-md bg-pure-white border border-soft-stone text-charcoal-black hover:border-primary-container transition-all duration-200 active:scale-95" data-ecosystem="Lahan Basah &amp; Mangrove">
+          Lahan Basah &amp; Mangrove
+        </button>
+</div>
+<div class="relative shrink-0">
+<select aria-label="Filter Status Konservasi" class="appearance-none bg-pure-white border border-soft-stone rounded-lg pl-4 pr-10 py-2 font-label-md text-label-md text-charcoal-black focus:border-primary-container focus:ring-0 cursor-pointer" id="status-filter">
+<option value="all">Semua Status Konservasi</option>
+<option value="Kritis">Kritis (CR)</option>
+<option value="Terancam">Terancam (EN)</option>
+<option value="Rentan">Rentan (VU)</option>
+</select>
+<span class="material-symbols-outlined text-on-surface-variant text-lg pointer-events-none absolute right-3 top-1/2 -translate-y-1/2" data-icon="expand_more">expand_more</span>
+</div>
+</section>
+<section class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-stretch">
+<div class="lg:col-span-8 bg-pure-white border border-soft-stone rounded-2xl p-4 sm:p-6 flex flex-col justify-between relative overflow-hidden shadow-sm">
+<div class="flex items-center justify-between mb-4">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary inline-block"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Prioritas Konservasi Kritis</span>
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container inline-block ml-3"></span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">Kawasan Lindung Utama</span>
+</div>
+<span class="font-label-sm text-label-sm text-on-surface-variant hidden sm:inline">Klik pin lokasi untuk melihat detail</span>
+</div>
+<div class="relative w-full aspect-[16/10] bg-surface-container-low rounded-xl overflow-hidden border border-soft-stone">
+<img alt="Peta Kepulauan Indonesia" class="w-full h-full object-cover opacity-90" data-alt="An editorial minimalist topographic map of the Indonesian archipelago from Sumatra to Papua, rendered in soft warm ivory and sage green tones with subtle coastal contour lines, clean cartographic aesthetic, high-key natural daylight, matching a modern nature-tech conservation platform." data-location="Indonesia" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDzaayoOFPKm2dh0N3gcQpfvh0Gx66_Eryi2BI4xCi5UxqqKsq4VHevIjJS8SStEEWXTrT3LsZwIaSUAKZxVx5nKsNDQ1AzqTV-Rw7NdDp-Cin34EBcrFyihzrHU-b0J38GHkhTRqcEZs1OkixOcDJb4ftXC8SuscTPaZ92bBFcP7aaLwG0ISocvg5iHWmIXJ1ytw-tRboxIw6u0cLpWIX0RFAoRmFCh6aIFS1505s"/>
+<button aria-label="Taman Nasional Gunung Leuser, Sumatra" class="map-pin group absolute top-[34%] left-[15%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none" data-region="sumatra">
+<span class="relative w-5 h-5 rounded-full bg-secondary text-secondary border-2 border-pure-white shadow-md pin-pulse transition-transform group-hover:scale-125"></span>
+<span class="mt-1.5 px-2 py-0.5 rounded bg-pure-white/95 text-charcoal-black font-label-sm text-label-sm shadow-sm border border-soft-stone whitespace-nowrap">Sumatra</span>
+</button>
+<button aria-label="Taman Nasional Ujung Kulon, Jawa" class="map-pin group absolute top-[72%] left-[31%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none" data-region="jawa">
+<span class="relative w-4 h-4 rounded-full bg-secondary text-secondary border-2 border-pure-white shadow-md transition-transform group-hover:scale-125"></span>
+<span class="mt-1.5 px-2 py-0.5 rounded bg-pure-white/95 text-charcoal-black font-label-sm text-label-sm shadow-sm border border-soft-stone whitespace-nowrap">Jawa</span>
+</button>
+<button aria-label="Taman Nasional Tanjung Puting, Kalimantan" class="map-pin group absolute top-[38%] left-[41%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none" data-region="kalimantan">
+<span class="relative w-4 h-4 rounded-full bg-primary-container text-primary-container border-2 border-pure-white shadow-md transition-transform group-hover:scale-125"></span>
+<span class="mt-1.5 px-2 py-0.5 rounded bg-pure-white/95 text-charcoal-black font-label-sm text-label-sm shadow-sm border border-soft-stone whitespace-nowrap">Kalimantan</span>
+</button>
+<button aria-label="Taman Nasional Lore Lindu, Sulawesi" class="map-pin group absolute top-[43%] left-[57%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none" data-region="sulawesi">
+<span class="relative w-4 h-4 rounded-full bg-primary-container text-primary-container border-2 border-pure-white shadow-md transition-transform group-hover:scale-125"></span>
+<span class="mt-1.5 px-2 py-0.5 rounded bg-pure-white/95 text-charcoal-black font-label-sm text-label-sm shadow-sm border border-soft-stone whitespace-nowrap">Sulawesi</span>
+</button>
+<button aria-label="Taman Nasional Komodo, Nusa Tenggara" class="map-pin group absolute top-[76%] left-[56%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none" data-region="nusatenggara">
+<span class="relative w-4 h-4 rounded-full bg-secondary text-secondary border-2 border-pure-white shadow-md transition-transform group-hover:scale-125"></span>
+<span class="mt-1.5 px-2 py-0.5 rounded bg-pure-white/95 text-charcoal-black font-label-sm text-label-sm shadow-sm border border-soft-stone whitespace-nowrap">Nusa Tenggara</span>
+</button>
+<button aria-label="Taman Nasional Lorentz, Papua" class="map-pin group absolute top-[52%] left-[84%] -translate-x-1/2 -translate-y-1/2 flex flex-col items-center focus:outline-none" data-region="papua">
+<span class="relative w-4 h-4 rounded-full bg-primary-container text-primary-container border-2 border-pure-white shadow-md transition-transform group-hover:scale-125"></span>
+<span class="mt-1.5 px-2 py-0.5 rounded bg-pure-white/95 text-charcoal-black font-label-sm text-label-sm shadow-sm border border-soft-stone whitespace-nowrap">Papua</span>
+</button>
+</div>
+</div>
+<aside class="lg:col-span-4 bg-pure-white border border-soft-stone rounded-2xl p-6 flex flex-col justify-between shadow-sm" id="habitat-detail-panel">
+<div>
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="inline-flex items-center px-3 py-1 rounded-full font-label-sm text-label-sm bg-crimson-alert text-pure-white" id="detail-badge">
+              Kritis
+            </span>
+<span class="font-label-sm text-label-sm text-on-surface-variant" id="detail-ecosystem-tag">
+              Hutan Hujan Tropis
+            </span>
+</div>
+<h2 class="font-headline-md text-headline-md text-charcoal-black mb-2" id="detail-title">
+            Taman Nasional Gunung Leuser (Sumatra)
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6" id="detail-desc">
+            Salah satu kawasan pelestarian alam terpenting di Asia Tenggara yang menjadi benteng terakhir bagi mamalia besar endemik Sumatra.
+          </p>
+<div class="grid grid-cols-2 gap-3 mb-6">
+<div class="bg-warm-ivory rounded-xl p-3.5 border border-soft-stone">
+<div class="flex items-center gap-1.5 text-on-surface-variant mb-1">
+<span class="material-symbols-outlined text-base" data-icon="forest">forest</span>
+<span class="font-label-sm text-label-sm">Luas Kawasan</span>
+</div>
+<p class="font-title-lg text-title-lg text-charcoal-black" id="detail-area">1.094.692 Ha</p>
+</div>
+<div class="bg-warm-ivory rounded-xl p-3.5 border border-soft-stone">
+<div class="flex items-center gap-1.5 text-on-surface-variant mb-1">
+<span class="material-symbols-outlined text-base" data-icon="pets">pets</span>
+<span class="font-label-sm text-label-sm">Spesies Endemik</span>
+</div>
+<p class="font-title-lg text-title-lg text-charcoal-black" id="detail-species-count">89 Spesies</p>
+</div>
+</div>
+<div class="mb-6">
+<h3 class="font-label-md text-label-md text-charcoal-black mb-3">Satwa Endemik Utama</h3>
+<ul class="space-y-2.5" id="detail-species-list">
+<li class="flex items-center justify-between bg-surface-container-low px-3.5 py-2.5 rounded-lg">
+<span class="font-body-md text-body-md text-charcoal-black font-medium">Harimau Sumatra</span>
+<span class="font-body-sm-italic text-body-sm-italic italic text-on-surface-variant">Panthera tigris sumatrae</span>
+</li>
+<li class="flex items-center justify-between bg-surface-container-low px-3.5 py-2.5 rounded-lg">
+<span class="font-body-md text-body-md text-charcoal-black font-medium">Orangutan Sumatra</span>
+<span class="font-body-sm-italic text-body-sm-italic italic text-on-surface-variant">Pongo abelii</span>
+</li>
+<li class="flex items-center justify-between bg-surface-container-low px-3.5 py-2.5 rounded-lg">
+<span class="font-body-md text-body-md text-charcoal-black font-medium">Badak Sumatra</span>
+<span class="font-body-sm-italic text-body-sm-italic italic text-on-surface-variant">Dicerorhinus sumatrensis</span>
+</li>
+</ul>
+</div>
+</div>
+<a class="w-full inline-flex items-center justify-center gap-2 bg-secondary hover:bg-on-secondary-fixed-variant text-pure-white font-label-md text-label-md px-6 py-3 rounded-lg transition-all duration-200 active:scale-95" href="#">
+<span>Lihat Satwa di Wilayah Ini</span>
+<span class="material-symbols-outlined text-lg" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</aside>
+</section>
+</main>
+<footer class="w-full bg-warm-ivory border-t border-outline-variant mt-12">
+<div class="max-w-7xl mx-auto px-6 py-12 flex flex-col md:flex-row items-center justify-between gap-6">
+<div class="flex flex-col items-center md:items-start gap-2">
+<a class="font-headline-md text-headline-md font-bold text-charcoal-black" href="#">
+          Nusantara<span class="text-secondary">Fauna</span>
+</a>
+<p class="font-body-md text-body-md text-on-surface-variant text-center md:text-left">
+          © 2025 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.
+        </p>
+</div>
+<nav aria-label="Navigasi Footer" class="flex flex-wrap items-center justify-center gap-6">
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Jelajahi</a>
+<a class="font-label-sm text-label-sm text-secondary font-bold transition-colors duration-200" href="#">Peta Habitat</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Konservasi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Donasi</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Tentang Kami</a>
+<a class="font-label-sm text-label-sm text-on-surface-variant hover:text-secondary transition-colors duration-200" href="#">Kontak</a>
+</nav>
+</div>
+</footer>
+<script>
+    const habitatData = {
+      sumatra: {
+        title: "Taman Nasional Gunung Leuser (Sumatra)",
+        ecosystem: "Hutan Hujan Tropis",
+        status: "Kritis",
+        statusClass: "bg-crimson-alert text-pure-white",
+        desc: "Salah satu kawasan pelestarian alam terpenting di Asia Tenggara yang menjadi benteng terakhir bagi mamalia besar endemik Sumatra.",
+        area: "1.094.692 Ha",
+        count: "89 Spesies",
+        species: [
+          { name: "Harimau Sumatra", latin: "Panthera tigris sumatrae" },
+          { name: "Orangutan Sumatra", latin: "Pongo abelii" },
+          { name: "Badak Sumatra", latin: "Dicerorhinus sumatrensis" }
+        ]
+      },
+      jawa: {
+        title: "Taman Nasional Ujung Kulon (Jawa)",
+        ecosystem: "Hutan Hujan Tropis",
+        status: "Kritis",
+        statusClass: "bg-crimson-alert text-pure-white",
+        desc: "Situs Warisan Dunia UNESCO di ujung barat Pulau Jawa yang melindungi populasi terakhir Badak Jawa di alam liar.",
+        area: "122.956 Ha",
+        count: "35 Spesies",
+        species: [
+          { name: "Badak Jawa", latin: "Rhinoceros sondaicus" },
+          { name: "Owa Jawa", latin: "Hylobates moloch" },
+          { name: "Elang Jawa", latin: "Nisaetus bartelsi" }
+        ]
+      },
+      kalimantan: {
+        title: "Taman Nasional Tanjung Puting (Kalimantan)",
+        ecosystem: "Lahan Basah & Mangrove",
+        status: "Terancam",
+        statusClass: "bg-soft-amber text-amber-text",
+        desc: "Kawasan hutan rawa gambut dan mangrove yang menjadi pusat rehabilitasi serta habitat alami Orangutan Kalimantan.",
+        area: "415.040 Ha",
+        count: "64 Spesies",
+        species: [
+          { name: "Orangutan Kalimantan", latin: "Pongo pygmaeus" },
+          { name: "Bekantan", latin: "Nasalis larvatus" },
+          { name: "Macan Dahan", latin: "Neofelis diardi" }
+        ]
+      },
+      sulawesi: {
+        title: "Taman Nasional Lore Lindu (Sulawesi)",
+        ecosystem: "Pegunungan",
+        status: "Terancam",
+        statusClass: "bg-soft-amber text-amber-text",
+        desc: "Ekosistem hutan pegunungan Wallacea yang kaya akan satwa endemik unik hasil isolasi geografis jutaan tahun.",
+        area: "217.991 Ha",
+        count: "52 Spesies",
+        species: [
+          { name: "Anoa Pegunungan", latin: "Bubalus quarlesi" },
+          { name: "Babirusa", latin: "Babyrousa celebensis" },
+          { name: "Tarsius Spektral", latin: "Tarsius tarsier" }
+        ]
+      },
+      nusatenggara: {
+        title: "Taman Nasional Komodo (Nusa Tenggara)",
+        ecosystem: "Sabana & Padang Rumput",
+        status: "Terancam",
+        statusClass: "bg-soft-amber text-amber-text",
+        desc: "Bentang alam sabana kering dan perairan laut jernih yang menjadi satu-satunya habitat alami kadal purba Komodo.",
+        area: "173.300 Ha",
+        count: "28 Spesies",
+        species: [
+          { name: "Komodo", latin: "Varanus komodoensis" },
+          { name: "Kakatua Jambul Kuning", latin: "Cacatua sulphurea" },
+          { name: "Rusa Timor", latin: "Rusa timorensis" }
+        ]
+      },
+      papua: {
+        title: "Taman Nasional Lorentz (Papua)",
+        ecosystem: "Pegunungan",
+        status: "Rentan",
+        statusClass: "bg-primary-container text-pure-white",
+        desc: "Kawasan lindung terbesar di Asia Tenggara yang membentang dari gletser tropis Puncak Jaya hingga hutan bakau pesisir.",
+        area: "2.350.000 Ha",
+        count: "123 Spesies",
+        species: [
+          { name: "Cenderawasih Kuning", latin: "Paradisaea minor" },
+          { name: "Kasuari Gelambir Ganda", latin: "Casuarius casuarius" },
+          { name: "Kanguru Pohon Mantel Emas", latin: "Dendrolagus pulcherrimus" }
+        ]
+      }
+    };
+
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    const ecosystemPills = document.querySelectorAll('.ecosystem-pill');
+    ecosystemPills.forEach(pill => {
+      pill.addEventListener('click', () => {
+        ecosystemPills.forEach(p => {
+          p.classList.remove('bg-primary-container', 'text-pure-white');
+          p.classList.add('bg-pure-white', 'border', 'border-soft-stone', 'text-charcoal-black');
+        });
+        pill.classList.remove('bg-pure-white', 'border', 'border-soft-stone', 'text-charcoal-black');
+        pill.classList.add('bg-primary-container', 'text-pure-white');
+      });
+    });
+
+    const mapPins = document.querySelectorAll('.map-pin');
+    mapPins.forEach(pin => {
+      pin.addEventListener('click', () => {
+        const regionKey = pin.getAttribute('data-region');
+        const data = habitatData[regionKey];
+        if (!data) return;
+
+        document.getElementById('detail-title').textContent = data.title;
+        document.getElementById('detail-ecosystem-tag').textContent = data.ecosystem;
+        document.getElementById('detail-desc').textContent = data.desc;
+        document.getElementById('detail-area').textContent = data.area;
+        document.getElementById('detail-species-count').textContent = data.count;
+
+        const badge = document.getElementById('detail-badge');
+        badge.textContent = data.status;
+        badge.className = `inline-flex items-center px-3 py-1 rounded-full font-label-sm text-label-sm ${data.statusClass}`;
+
+        const listEl = document.getElementById('detail-species-list');
+        listEl.innerHTML = data.species.map(sp => `
+          <li class="flex items-center justify-between bg-surface-container-low px-3.5 py-2.5 rounded-lg">
+            <span class="font-body-md text-body-md text-charcoal-black font-medium">${sp.name}</span>
+            <span class="font-body-sm-italic text-body-sm-italic italic text-on-surface-variant">${sp.latin}</span>
+          </li>
+        `).join('');
+
+        mapPins.forEach(p => {
+          const dot = p.querySelector('span:first-child');
+          dot.classList.remove('pin-pulse', 'scale-125');
+        });
+        const activeDot = pin.querySelector('span:first-child');
+        activeDot.classList.add('pin-pulse', 'scale-125');
+      });
+    });
+  </script>
+</body></html>

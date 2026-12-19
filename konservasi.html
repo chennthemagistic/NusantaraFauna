@@ -1,0 +1,569 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Konservasi — NusantaraFauna</title>
+  <meta name="description" content="Konservasi yang berpijak di lapangan: enam program di lima wilayah, peran warga sekitar kawasan, tantangan yang belum selesai, dan langkah nyata yang bisa Anda jalani.">
+  <meta name="theme-color" content="#122620">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');if(!('startViewTransition' in document))document.documentElement.classList.add('no-vt');</script>
+  <script src="assets/js/species-profiles.js" defer></script>
+  <script src="assets/js/references.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/regions-ecosystems.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="conservation">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+        <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a class="nav-link" href="index.html">Jelajahi</a>
+        <a class="nav-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="nav-link active" href="konservasi.html" aria-current="page">Konservasi</a>
+        <a class="nav-link" href="donasi.html">Donasi</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-search">
+          <div class="search-field" data-search>
+            
+            <input class="search-input" id="header-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="header-search-results" aria-autocomplete="list">
+            <div class="search-dropdown" id="header-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"><span data-menu-label>Menu</span></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Navigasi seluler">
+        <a class="mobile-nav-link" href="index.html">Jelajahi </a>
+        <a class="mobile-nav-link" href="peta-habitat.html">Peta Habitat </a>
+        <a class="mobile-nav-link" href="ekosistem.html">Ekosistem </a>
+        <a class="mobile-nav-link active" href="konservasi.html" aria-current="page">Konservasi </a>
+        <a class="mobile-nav-link" href="donasi.html">Donasi </a>
+        <a class="mobile-nav-link" href="metodologi.html">Metodologi &amp; Sumber </a>
+      </nav>
+      <div class="mobile-search">
+        <div class="search-field" data-search>
+          
+          <input class="search-input" id="mobile-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="mobile-search-results" aria-autocomplete="list">
+          <div class="search-dropdown" id="mobile-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-main conservation-main container">
+    <section class="conservation-hero" aria-labelledby="conservation-title">
+      <img class="hero-bg" src="assets/images/hero-forest.jpg" alt="Kanopi hutan hujan tropis Indonesia yang berkabut saat fajar" width="1408" height="768" fetchpriority="high">
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <span class="hero-badge">Konservasi Berbasis Warga &amp; Bukti Lapangan</span>
+        <h1 class="hero-title" id="conservation-title">Melindungi Masa Depan Satwa Endemik Indonesia</h1>
+        <p class="hero-text">Konservasi tidak berhenti di peta dan angka. Bersama jagawana, petani hutan, nelayan, pemandu ekowisata, dan peneliti lokal, kami merawat koridor habitat, memantau satwa, dan menjaga ruang hidup bersama — pulau demi pulau.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent" href="#program-unggulan">Lihat Program Lapangan </a>
+          <a class="btn btn-ghost" href="#warga-penjaga">Siapa yang Menjaga</a>
+        </div>
+        <ul class="hero-facts" aria-label="Ringkasan kerja lapangan">
+          <li><strong data-conservation-stat="programs">6</strong> program lapangan</li>
+          <li><strong data-conservation-stat="program-regions">5</strong> dari 6 wilayah punya program khusus</li>
+          <li><strong data-conservation-stat="ecosystems">4</strong> ekosistem acuan</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="impact-section" aria-labelledby="impact-title">
+      <div class="section-head impact-head">
+        <div>
+          <p class="eyebrow">Yang Kami Ukur</p>
+          <h2 class="section-title" id="impact-title">Angka yang Berpijak pada Data</h2>
+        </div>
+        <p class="section-lead">Kami hanya menghitung apa yang bisa ditelusuri dari katalog dan program — termasuk hal yang belum selesai.</p>
+      </div>
+      <div class="metrics-grid">
+        <article class="metric-card" data-reveal style="--i:0">
+          
+          <div>
+            <p class="metric-value" data-conservation-metric="programs">6</p>
+            <p class="metric-label">Program lapangan</p>
+            <p class="metric-note">Dari koridor hutan dan sungai hingga ekowisata adat.</p>
+          </div>
+        </article>
+        <article class="metric-card" data-reveal style="--i:1">
+          
+          <div>
+            <p class="metric-value" data-conservation-metric="program-regions">5</p>
+            <p class="metric-label">Wilayah dengan program khusus</p>
+            <p class="metric-note">Sumatra, Jawa, Kalimantan, Sulawesi, dan Papua. Nusa Tenggara belum.</p>
+          </div>
+        </article>
+        <article class="metric-card" data-reveal style="--i:2">
+          
+          <div>
+            <p class="metric-value" data-conservation-metric="citizen-programs">6/6</p>
+            <p class="metric-label">Program melibatkan warga</p>
+            <p class="metric-note">Petani, nelayan, pemandu, jagawana, atau pemilik ulayat.</p>
+          </div>
+        </article>
+        <article class="metric-card" data-reveal style="--i:3">
+          
+          <div>
+            <p class="metric-value" data-conservation-metric="species">60</p>
+            <p class="metric-label">Spesies terkurasi</p>
+            <p class="metric-note">Sepuluh per wilayah, semua punya profil dan rujukan.</p>
+          </div>
+        </article>
+        <article class="metric-card" data-reveal style="--i:4">
+          
+          <div>
+            <p class="metric-value" data-conservation-metric="critical">13</p>
+            <p class="metric-label">Spesies berstatus Kritis</p>
+            <p class="metric-note">30 Terancam dan 17 Rentan dari 60 spesies katalog.</p>
+          </div>
+        </article>
+        <article class="metric-card" data-reveal style="--i:5">
+          
+          <div>
+            <p class="metric-value" data-conservation-metric="ecosystems">4</p>
+            <p class="metric-label">Ekosistem acuan</p>
+            <p class="metric-note">Hutan hujan tropis, pegunungan, sabana, lahan basah.</p>
+          </div>
+        </article>
+      </div>
+      <p class="metrics-footnote" data-reveal="fade"><span>Angka di atas dihitung dari katalog dan data program di situs ini, bukan klaim dampak global. <a href="metodologi.html#batas-data">Baca batas data &amp; disclaimer</a>.</span></p>
+    </section>
+
+    <section id="program-unggulan" aria-labelledby="program-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Inisiatif Lapangan</p>
+          <h2 class="section-title" id="program-title">Program Konservasi Unggulan</h2>
+        </div>
+        <p class="section-lead">Enam program di lima wilayah. Saring berdasarkan pulau untuk melihat kerja yang berjalan di sana — termasuk wilayah yang belum memiliki program khusus.</p>
+      </div>
+      <div class="program-toolbar" id="program-toolbar" hidden>
+        <div class="program-filter-row" id="program-filter-row" role="group" aria-label="Saring program berdasarkan wilayah"></div>
+        <p class="program-filter-status" id="program-filter-status" role="status" aria-live="polite"></p>
+      </div>
+      <div class="program-grid" id="program-grid">
+        <noscript>
+          <p class="empty-text">Aktifkan JavaScript untuk melihat program konservasi unggulan.</p>
+        </noscript>
+      </div>
+      <div class="program-empty" id="program-empty" hidden>
+        
+        <h3 class="program-empty-title" id="program-empty-title">Belum ada program lapangan khusus di Nusa Tenggara</h3>
+        <p class="program-empty-text" id="program-empty-text">Kami belum memiliki program unggulan yang berbasis di Nusa Tenggara. Wilayah ini tetap memiliki 10 spesies endemik terkurasi dan tantangan konservasi yang tercatat di profil wilayahnya.</p>
+        <div class="program-empty-actions">
+          <a class="btn btn-accent" id="program-empty-profile" href="peta-habitat.html?region=nusatenggara#profil-wilayah">Lihat Profil Nusa Tenggara </a>
+          <a class="btn btn-outline" id="program-empty-catalog" href="index.html?region=Nusa%20Tenggara">Jelajahi 10 Spesies</a>
+        </div>
+      </div>
+      <div class="field-honesty" data-reveal="fade">
+        
+        <p><strong>Cara membaca angka program.</strong> Persentase adalah capaian terhadap target program — bukan peluang keberhasilan spesies — dan dilaporkan secara berkala untuk tujuan edukasi. Setiap detail program memuat cara kerja, warga yang terlibat, dan tantangan yang belum selesai. <a href="metodologi.html#batas-data">Batas data &amp; disclaimer</a>.</p>
+      </div>
+    </section>
+
+    <section class="community-section" id="warga-penjaga" aria-labelledby="community-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Konservasi Berbasis Warga</p>
+          <h2 class="section-title" id="community-title">Yang Menjaga di Garis Depan</h2>
+        </div>
+        <p class="section-lead">Program tidak berjalan sendiri. Di desa-desa penyangga, warga menjalankan peran yang berbeda setiap hari — sering kali jauh dari sorotan.</p>
+      </div>
+      <div class="community-grid">
+        <article class="community-card" data-reveal style="--i:0">
+          <div class="community-card-head">
+            
+            <span class="community-card-index" aria-hidden="true">01</span>
+          </div>
+          <p class="community-card-eyebrow">Patroli &amp; Perlindungan</p>
+          <h3 class="community-card-title">Jagawana &amp; warga patroli</h3>
+          <p class="community-card-desc">Menyisir rute hutan bersama jagawana, melepas jerat, dan mencatat tanda keberadaan satwa. Pengetahuan warga tentang jalur dan musim sering menjadi navigasi utama di lapangan.</p>
+          <div class="community-card-links">
+            <button class="community-program-link" type="button" data-program-modal="badak-jawa" aria-haspopup="dialog">Badak Jawa </button>
+            <button class="community-program-link" type="button" data-program-modal="harimau-sumatra" aria-haspopup="dialog">Harimau Sumatra </button>
+          </div>
+        </article>
+        <article class="community-card" data-reveal style="--i:1">
+          <div class="community-card-head">
+            
+            <span class="community-card-index" aria-hidden="true">02</span>
+          </div>
+          <p class="community-card-eyebrow">Pembibitan &amp; Restorasi</p>
+          <h3 class="community-card-title">Petani hutan &amp; pembibitan</h3>
+          <p class="community-card-desc">Menyemai bibit pohon pakan di persemaian desa, menanam di titik koridor, dan merawatnya hingga tumbuh. Insentif pembibitan membuat pemulihan hutan sekaligus menjadi pendapatan.</p>
+          <div class="community-card-links">
+            <button class="community-program-link" type="button" data-program-modal="restorasi" aria-haspopup="dialog">Restorasi Koridor </button>
+          </div>
+        </article>
+        <article class="community-card" data-reveal style="--i:2">
+          <div class="community-card-head">
+            
+            <span class="community-card-index" aria-hidden="true">03</span>
+          </div>
+          <p class="community-card-eyebrow">Sungai &amp; Perairan</p>
+          <h3 class="community-card-title">Nelayan &amp; pemantau sungai</h3>
+          <p class="community-card-desc">Mencatat kemunculan pesut, melaporkan perubahan kualitas air, dan menyesuaikan cara menangkap ikan agar jaring tidak membahayakan satwa air.</p>
+          <div class="community-card-links">
+            <button class="community-program-link" type="button" data-program-modal="pesut" aria-haspopup="dialog">Pesut Mahakam </button>
+          </div>
+        </article>
+        <article class="community-card" data-reveal style="--i:0">
+          <div class="community-card-head">
+            
+            <span class="community-card-index" aria-hidden="true">04</span>
+          </div>
+          <p class="community-card-eyebrow">Ekowisata Adat</p>
+          <h3 class="community-card-title">Pemandu ekowisata adat</h3>
+          <p class="community-card-desc">Memandu pengamatan cenderawasih dari jarak aman, menjaga pohon menari (lek) tetap utuh, dan memastikan pendapatan kunjungan kembali ke desa.</p>
+          <div class="community-card-links">
+            <button class="community-program-link" type="button" data-program-modal="cenderawasih" aria-haspopup="dialog">Cenderawasih Papua </button>
+          </div>
+        </article>
+        <article class="community-card" data-reveal style="--i:1">
+          <div class="community-card-head">
+            
+            <span class="community-card-index" aria-hidden="true">05</span>
+          </div>
+          <p class="community-card-eyebrow">Pemantauan &amp; Riset</p>
+          <h3 class="community-card-title">Pemantau &amp; peneliti lokal</h3>
+          <p class="community-card-desc">Memasang kamera jebak, membaca jejak, dan mencatat populasi bersama peneliti. Temuan lapangan menjadi dasar penyesuaian target program.</p>
+          <div class="community-card-links">
+            <button class="community-program-link" type="button" data-program-modal="sulawesi" aria-haspopup="dialog">Anoa &amp; Babirusa </button>
+            <button class="community-program-link" type="button" data-program-modal="badak-jawa" aria-haspopup="dialog">Badak Jawa </button>
+          </div>
+        </article>
+        <article class="community-card" data-reveal style="--i:2">
+          <div class="community-card-head">
+            
+            <span class="community-card-index" aria-hidden="true">06</span>
+          </div>
+          <p class="community-card-eyebrow">Kesepakatan &amp; Ulayat</p>
+          <h3 class="community-card-title">Pemilik ulayat &amp; pemerintah desa</h3>
+          <p class="community-card-desc">Menyepakati batas kawasan, aturan pemanfaatan, dan pembagian manfaat sebelum survei atau patroli dimulai. Tanpa persetujuan mereka, program tidak berjalan.</p>
+          <div class="community-card-links">
+            <button class="community-program-link" type="button" data-program-modal="cenderawasih" aria-haspopup="dialog">Cenderawasih Papua </button>
+            <button class="community-program-link" type="button" data-program-modal="sulawesi" aria-haspopup="dialog">Kawasan Lindung Sulawesi </button>
+          </div>
+        </article>
+      </div>
+      <div class="field-principles" data-reveal="fade">
+        <p class="field-principles-head">Empat prinsip yang kami pegang</p>
+        <ul class="field-principles-list">
+          <li><span><strong>Persetujuan lebih dulu</strong>Warga dan pemilik ulayat menyetujui lokasi serta tujuan sebelum survei dimulai.</span></li>
+          <li><span><strong>Manfaat tetap di desa</strong>Pembibitan, pemanduan, dan pemantauan diupayakan menjadi pendapatan warga.</span></li>
+          <li><span><strong>Data untuk bersama</strong>Catatan lapangan dibagikan kembali kepada mitra warga dalam bahasa yang mudah dipahami.</span></li>
+          <li><span><strong>Keselamatan dulu</strong>Target program tidak mengalahkan keselamatan tim patroli dan warga.</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="threat-section" id="ancaman" aria-labelledby="threat-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Mengapa Ini Mendesak</p>
+          <h2 class="section-title" id="threat-title">Ancaman Terbesar bagi Satwa Endemik</h2>
+        </div>
+        <p class="section-lead">Tekanan yang saling menguatkan membuat populasi satwa menyusut cepat. Memahami akar masalah adalah langkah pertama untuk melindungi mereka.</p>
+      </div>
+      <div class="threat-grid">
+        <article class="threat-card" data-reveal style="--i:0">
+          <div class="threat-head">
+            
+            <span class="threat-index" aria-hidden="true">01</span>
+          </div>
+          <h3 class="threat-title">Hilangnya Habitat</h3>
+          <p class="threat-desc">Pembukaan lahan untuk perkebunan, tambang, dan pemukiman memecah hutan menjadi kantong-kantong kecil yang sulit dijangkau satwa untuk mencari makan dan bereproduksi.</p>
+          <p class="threat-note">Fragmentasi hutan memutus jalur jelajah dan migrasi satwa.</p>
+          <p class="threat-response"><span class="threat-response-label">Respons lapangan</span><button class="threat-response-link" type="button" data-program-modal="restorasi" aria-haspopup="dialog">Restorasi Koridor Kalimantan </button></p>
+        </article>
+        <article class="threat-card" data-reveal style="--i:1">
+          <div class="threat-head">
+            
+            <span class="threat-index" aria-hidden="true">02</span>
+          </div>
+          <h3 class="threat-title">Perburuan &amp; Perdagangan Ilegal</h3>
+          <p class="threat-desc">Kulit, gading, paruh, dan bagian tubuh satwa diperdagangkan secara ilegal. Permintaan pasar liar mendorong penangkapan yang menguras populasi paling rentan.</p>
+          <p class="threat-note">Jangan membeli produk apa pun yang berasal dari satwa dilindungi.</p>
+          <p class="threat-response"><span class="threat-response-label">Respons lapangan</span><button class="threat-response-link" type="button" data-program-modal="harimau-sumatra" aria-haspopup="dialog">Patroli Harimau Sumatra </button></p>
+        </article>
+        <article class="threat-card" data-reveal style="--i:2">
+          <div class="threat-head">
+            
+            <span class="threat-index" aria-hidden="true">03</span>
+          </div>
+          <h3 class="threat-title">Krisis Iklim &amp; Bencana</h3>
+          <p class="threat-desc">Kekeringan panjang, kebakaran hutan, dan cuaca ekstrem merusak sumber pakan serta tempat berkembang biak, terutama di kawasan gambut dan pesisir.</p>
+          <p class="threat-note">Musim yang tidak menentu mengganggu siklus reproduksi satwa.</p>
+          <p class="threat-response"><span class="threat-response-label">Respons lapangan</span><button class="threat-response-link" type="button" data-program-modal="pesut" aria-haspopup="dialog">Jaga Sungai Mahakam </button></p>
+        </article>
+        <article class="threat-card" data-reveal style="--i:3">
+          <div class="threat-head">
+            
+            <span class="threat-index" aria-hidden="true">04</span>
+          </div>
+          <h3 class="threat-title">Spesies Invasif &amp; Penyakit</h3>
+          <p class="threat-desc">Predator asing, hewan peliharaan liar, dan wabah penyakit dapat menekan populasi endemik yang tidak memiliki pertahanan alami terhadap ancaman baru.</p>
+          <p class="threat-note">Jangan melepas hewan peliharaan ke kawasan hutan atau perairan.</p>
+          <p class="threat-response"><span class="threat-response-label">Respons lapangan</span><button class="threat-response-link" type="button" data-program-modal="badak-jawa" aria-haspopup="dialog">Perlindungan Badak Jawa </button></p>
+        </article>
+      </div>
+    </section>
+
+    <section class="approach-section" id="pendekatan" aria-labelledby="approach-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Cara Kami Bekerja</p>
+          <h2 class="section-title" id="approach-title">Empat Pilar Perlindungan Nyata</h2>
+        </div>
+        <p class="section-lead">Setiap program dirancang berbasis bukti ilmiah dan dijalankan bersama masyarakat yang hidup di sekitar kawasan.</p>
+      </div>
+      <ol class="approach-grid">
+        <li class="approach-card" data-reveal style="--i:0">
+          <span class="approach-number" aria-hidden="true">01</span>
+          
+          <h3 class="approach-title">Riset &amp; Pemetaan</h3>
+          <p class="approach-desc">Survei lapangan dan kamera jebak untuk memantau populasi, jalur jelajah, serta kualitas habitat setiap spesies prioritas.</p>
+          <p class="approach-example"><span class="approach-example-label">Contoh lapangan</span><button class="approach-example-link" type="button" data-program-modal="badak-jawa" aria-haspopup="dialog">Kamera jebak Badak Jawa Ujung Kulon </button></p>
+        </li>
+        <li class="approach-card" data-reveal style="--i:1">
+          <span class="approach-number" aria-hidden="true">02</span>
+          
+          <h3 class="approach-title">Perlindungan &amp; Patroli</h3>
+          <p class="approach-desc">Patroli kolaboratif bersama jagawana dan warga desa penyangga untuk mencegah perburuan serta pembukaan lahan liar.</p>
+          <p class="approach-example"><span class="approach-example-label">Contoh lapangan</span><button class="approach-example-link" type="button" data-program-modal="harimau-sumatra" aria-haspopup="dialog">Patroli anti-jerat Kerinci Seblat–Bukit Tigapuluh </button></p>
+        </li>
+        <li class="approach-card" data-reveal style="--i:2">
+          <span class="approach-number" aria-hidden="true">03</span>
+          
+          <h3 class="approach-title">Restorasi Habitat</h3>
+          <p class="approach-desc">Penanaman kembali koridor yang terputus dan pemulihan gambut agar satwa dapat bergerak aman antar-kantong habitat.</p>
+          <p class="approach-example"><span class="approach-example-label">Contoh lapangan</span><button class="approach-example-link" type="button" data-program-modal="restorasi" aria-haspopup="dialog">Pembibitan warga &amp; penanaman koridor Kalimantan </button></p>
+        </li>
+        <li class="approach-card" data-reveal style="--i:3">
+          <span class="approach-number" aria-hidden="true">04</span>
+          
+          <h3 class="approach-title">Pemberdayaan Masyarakat</h3>
+          <p class="approach-desc">Pelatihan keterampilan alternatif, wisata alam lestari, dan insentif konservasi bagi warga sekitar kawasan.</p>
+          <p class="approach-example"><span class="approach-example-label">Contoh lapangan</span><button class="approach-example-link" type="button" data-program-modal="cenderawasih" aria-haspopup="dialog">Pelatihan pemandu ekowisata adat Papua </button></p>
+        </li>
+      </ol>
+    </section>
+
+    <section class="timeline-section" id="tonggak" aria-labelledby="timeline-title">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Perjalanan Kami</p>
+          <h2 class="section-title" id="timeline-title">Tonggak Konservasi NusantaraFauna</h2>
+        </div>
+        <p class="section-lead">Dari pemetaan awal kawasan hingga program lapangan yang kini berjalan di lima wilayah — dengan satu wilayah yang masih kami catat terbuka.</p>
+      </div>
+      <ol class="timeline">
+        <li class="timeline-item" data-reveal style="--i:0">
+          <span class="timeline-year">2021</span>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card">
+            <h3 class="timeline-title">Pemetaan Kawasan Prioritas</h3>
+            <p class="timeline-desc">Inventarisasi awal 36 kantong habitat dan penyusunan basis data profil satwa endemik di enam wilayah.</p>
+          </div>
+        </li>
+        <li class="timeline-item" data-reveal style="--i:1">
+          <span class="timeline-year">2022</span>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card">
+            <h3 class="timeline-title">Patroli Kolaboratif Pertama</h3>
+            <p class="timeline-desc">Jagawana dan warga desa penyangga mulai berpatroli bersama di kawasan rawan perburuan Sumatra dan Jawa.</p>
+          </div>
+        </li>
+        <li class="timeline-item" data-reveal style="--i:2">
+          <span class="timeline-year">2023</span>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card">
+            <h3 class="timeline-title">Restorasi Koridor Kalimantan</h3>
+            <p class="timeline-desc">Penanaman kembali koridor orangutan dan pesut Mahakam bersama masyarakat sekitar sungai dan hutan gambut.</p>
+          </div>
+        </li>
+        <li class="timeline-item" data-reveal style="--i:3">
+          <span class="timeline-year">2024</span>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card">
+            <h3 class="timeline-title">Pelepasliaran &amp; Adopsi Pohon</h3>
+            <p class="timeline-desc">Satwa hasil rehabilitasi kembali ke habitat alami, didukung skema adopsi pohon untuk petani dan relawan lokal.</p>
+          </div>
+        </li>
+        <li class="timeline-item" data-reveal style="--i:4">
+          <span class="timeline-year">2025</span>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card">
+            <h3 class="timeline-title">Ekspansi Sulawesi &amp; Papua</h3>
+            <p class="timeline-desc">Program kawasan lindung anoa–babirusa serta konservasi burung cenderawasih diperluas bersama mitra riset setempat.</p>
+          </div>
+        </li>
+        <li class="timeline-item" data-reveal style="--i:5">
+          <span class="timeline-year">2026</span>
+          <span class="timeline-dot" aria-hidden="true"></span>
+          <div class="timeline-card">
+            <h3 class="timeline-title">Enam Program di Lima Wilayah</h3>
+            <p class="timeline-desc">Enam program lapangan berjalan dari koridor Kalimantan hingga sungai Mahakam. Nusa Tenggara belum memiliki program khusus — dan itu kami tuliskan terbuka.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <section class="iucn-card" id="edukasi-iucn" aria-labelledby="iucn-title">
+      <div class="iucn-grid">
+        <div class="iucn-left">
+          <p class="eyebrow">Memahami Risiko Kepunahan</p>
+          <h2 class="section-title" id="iucn-title">Status &amp; Edukasi IUCN</h2>
+          <p>Daftar Merah IUCN menjadi acuan ilmiah global untuk menentukan tingkat keterancaman satwa endemik Indonesia. Di katalog NusantaraFauna, setiap profil mencantumkan salah satu dari tiga kategori berikut.</p>
+          <div class="iucn-counts" aria-label="Sebaran status konservasi di katalog NusantaraFauna">
+            <span class="iucn-count"><strong>13</strong> Kritis</span>
+            <span class="iucn-count"><strong>30</strong> Terancam</span>
+            <span class="iucn-count"><strong>17</strong> Rentan</span>
+          </div>
+          <div class="iucn-status-list">
+            <div class="status-card" data-reveal style="--i:0">
+              <span class="badge badge-critical">Kritis</span>
+              <div>
+                <h3 class="status-card-title">Critically Endangered (CR)</h3>
+                <p class="status-card-desc">Menghadapi risiko kepunahan sangat tinggi di alam liar dalam waktu dekat. Contoh: Harimau Sumatra, Jalak Bali, Pesut Mahakam, Yaki.</p>
+              </div>
+            </div>
+            <div class="status-card" data-reveal style="--i:1">
+              <span class="badge badge-amber">Terancam</span>
+              <div>
+                <h3 class="status-card-title">Endangered (EN)</h3>
+                <p class="status-card-desc">Populasi menurun drastis akibat penyempitan habitat dan perburuan. Contoh: Komodo, Anoa Pegunungan, Badak Jawa, Cenderawasih.</p>
+              </div>
+            </div>
+            <div class="status-card" data-reveal style="--i:2">
+              <span class="badge badge-protected">Rentan</span>
+              <div>
+                <h3 class="status-card-title">Vulnerable (VU)</h3>
+                <p class="status-card-desc">Berisiko terancam punah bila tekanan terhadap habitat dan populasinya tidak ditangani. Contoh: Rangkong Papan, Kucing Emas, Kuskus Sulawesi, Nuri Timor.</p>
+              </div>
+            </div>
+          </div>
+          <div class="iucn-tip" data-reveal style="--i:3">
+            
+            <p><strong>Status dapat berubah.</strong> Spesies Rentan bisa naik ke Terancam bila tekanan habitat berlanjut. Telusuri satwa berdasarkan status di <a href="index.html?q=Kritis">katalog ensiklopedia</a>.</p>
+          </div>
+        </div>
+
+        <div class="action-panel">
+          <div class="action-panel-head">
+            <h3 class="action-title">Langkah Nyata yang Bisa Anda Lakukan</h3>
+            <p class="action-lead">Pilih peran Anda untuk melihat langkah yang paling masuk akal dijalani — di sekitar kawasan maupun dari tempat Anda berada.</p>
+          </div>
+          <div class="action-filter" id="action-filter" hidden>
+            <div class="action-filter-row" id="action-filter-row" role="group" aria-label="Saring langkah nyata berdasarkan peran"></div>
+            <p class="action-filter-status" id="action-filter-status" role="status" aria-live="polite"></p>
+            <p class="action-empty" id="action-empty" hidden>Belum ada langkah untuk peran ini. Coba pilih peran lain.</p>
+          </div>
+          <div class="actions-grid" id="actions-grid">
+            <div class="action-card" data-roles="warga wisatawan" data-reveal style="--i:0">
+              
+              <h4 class="action-card-title">Ekowisata Bertanggung Jawab</h4>
+              <p class="action-card-desc">Pilih operator dan pemandu lokal, jaga jarak aman dari satwa, dan bawa kembali sampah Anda dari kawasan konservasi.</p>
+              <p class="action-fit"><span>Untuk warga sekitar kawasan &amp; wisatawan</span></p>
+            </div>
+            <div class="action-card" data-roles="warga pelajar wisatawan pendukung" data-reveal style="--i:1">
+              
+              <h4 class="action-card-title">Tolak Perdagangan Satwa</h4>
+              <p class="action-card-desc">Jangan membeli satwa liar dilindungi sebagai peliharaan, bagian tubuhnya, atau suvenir. Laporkan tawaran mencurigakan.</p>
+              <p class="action-fit"><span>Untuk semua peran</span></p>
+            </div>
+            <div class="action-card" data-roles="pelajar pendukung" data-reveal style="--i:2">
+              
+              <h4 class="action-card-title">Dukung Riset &amp; Restorasi</h4>
+              <p class="action-card-desc">Ikut mendanai pembibitan koridor, kamera jebak, atau patroli warga. Dukungan rutin membantu biaya bibit dan operasional lapangan.</p>
+              <p class="action-fit"><span>Untuk pelajar, pendidik &amp; pendukung jarak jauh</span></p>
+            </div>
+            <div class="action-card" data-roles="pelajar pendukung" data-reveal style="--i:3">
+              
+              <h4 class="action-card-title">Sebarkan Edukasi Ilmiah</h4>
+              <p class="action-card-desc">Bagikan profil dan status IUCN satwa endemik dari sumber yang bisa ditelusuri — bukan mitos atau klaim berlebihan.</p>
+              <p class="action-fit"><span>Untuk pelajar, pendidik &amp; pendukung jarak jauh</span></p>
+            </div>
+            <div class="action-card" data-roles="warga pelajar pendukung" data-reveal style="--i:4">
+              
+              <h4 class="action-card-title">Kurangi Jejak Karbon</h4>
+              <p class="action-card-desc">Hemat energi, kurangi sampah plastik, dan dukung transportasi ramah lingkungan untuk menekan laju perubahan iklim.</p>
+              <p class="action-fit"><span>Untuk warga, pelajar &amp; pendukung jarak jauh</span></p>
+            </div>
+            <div class="action-card" data-roles="warga wisatawan pendukung" data-reveal style="--i:5">
+              
+              <h4 class="action-card-title">Pilih Produk Lestari</h4>
+              <p class="action-card-desc">Utamakan produk bersertifikat yang tidak merusak hutan dan memberi harga adil bagi petani serta nelayan sekitar kawasan.</p>
+              <p class="action-fit"><span>Untuk warga, wisatawan &amp; pendukung jarak jauh</span></p>
+            </div>
+            <div class="action-card" data-roles="warga wisatawan pendukung" data-reveal style="--i:6">
+              
+              <h4 class="action-card-title">Laporkan Aktivitas Ilegal</h4>
+              <p class="action-card-desc">Catat lokasi, waktu, dan bukti bila aman, lalu laporkan ke hotline BKSDA setempat atau aparat desa. Jangan bertindak sendiri.</p>
+              <p class="action-fit"><span>Untuk warga, wisatawan &amp; pendukung jarak jauh</span></p>
+            </div>
+            <div class="action-card" data-roles="warga pelajar pendukung" data-reveal style="--i:7">
+              
+              <h4 class="action-card-title">Jadi Relawan &amp; Penggerak</h4>
+              <p class="action-card-desc">Ikuti penanaman mangrove, pembersihan sungai, atau kampanye edukasi satwa endemik di kota Anda — mulai dari kegiatan yang rutin dan terukur.</p>
+              <p class="action-fit"><span>Untuk warga, pelajar &amp; pendukung jarak jauh</span></p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta-band" aria-labelledby="cta-title" data-reveal="fade">
+      <div class="cta-band-copy">
+        <p class="cta-eyebrow">Bergabung dalam Misi</p>
+        <h2 class="cta-title" id="cta-title">Setiap Tindakan Kecil Menjaga Masa Depan Satwa Nusantara</h2>
+        <p class="cta-text">Dukung program lapangan kami atau mulai dari langkah sederhana di sekitar Anda — katalog satwa dan peta habitat siap menemani eksplorasi Anda.</p>
+      </div>
+      <div class="cta-actions">
+        <a class="btn btn-accent" href="donasi.html">Donasi Sekarang </a>
+        <a class="btn btn-ghost" href="peta-habitat.html">Jelajahi Peta Habitat</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+          <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+        </a>
+        <p class="footer-copy">© 2026 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.</p>
+        <p class="footer-meta">Terakhir diperbarui 17 Desember 2026 · v2.2</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a class="footer-link" href="index.html">Jelajahi</a>
+        <a class="footer-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="footer-link" href="ekosistem.html">Ekosistem</a>
+        <a class="footer-link active" href="konservasi.html" aria-current="page">Konservasi</a>
+        <a class="footer-link" href="donasi.html">Donasi</a>
+        <a class="footer-link" href="metodologi.html">Metodologi &amp; Sumber</a>
+        <button class="footer-link" type="button" data-info-modal="about">Tentang Kami</button>
+        <button class="footer-link" type="button" data-info-modal="contact">Kontak</button>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+</body>
+</html>

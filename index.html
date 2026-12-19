@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jelajahi Satwa Endemik Indonesia — NusantaraFauna</title>
+  <meta name="description" content="Temukan kekayaan fauna endemik Indonesia, pelajari habitat aslinya, dan dukung upaya pelestarian satwa langka bersama NusantaraFauna.">
+  <meta name="theme-color" content="#122620">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/playfair-display.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <script>document.documentElement.classList.add('js');if(!('startViewTransition' in document))document.documentElement.classList.add('no-vt');</script>
+  <script src="assets/js/species-profiles.js" defer></script>
+  <script src="assets/js/references.js" defer></script>
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/regions-ecosystems.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main">Lewati ke konten utama</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+        <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+      </a>
+      <nav class="primary-nav" aria-label="Navigasi utama">
+        <a class="nav-link active" href="index.html" aria-current="page">Jelajahi</a>
+        <a class="nav-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="nav-link" href="konservasi.html">Konservasi</a>
+        <a class="nav-link" href="donasi.html">Donasi</a>
+      </nav>
+      <div class="header-actions">
+        <div class="header-search">
+          <div class="search-field" data-search>
+            
+            <input class="search-input" id="header-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="header-search-results" aria-autocomplete="list">
+            <div class="search-dropdown" id="header-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+          </div>
+        </div>
+        <button class="menu-toggle" id="menu-toggle" type="button" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobile-menu"><span data-menu-label>Menu</span></button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <nav class="mobile-nav" aria-label="Navigasi seluler">
+        <a class="mobile-nav-link active" href="index.html" aria-current="page">Jelajahi </a>
+        <a class="mobile-nav-link" href="peta-habitat.html">Peta Habitat </a>
+        <a class="mobile-nav-link" href="ekosistem.html">Ekosistem </a>
+        <a class="mobile-nav-link" href="konservasi.html">Konservasi </a>
+        <a class="mobile-nav-link" href="donasi.html">Donasi </a>
+      </nav>
+      <div class="mobile-search">
+        <div class="search-field" data-search>
+          
+          <input class="search-input" id="mobile-search-input" type="search" placeholder="Search" aria-label="Cari satwa endemik" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="mobile-search-results" aria-autocomplete="list">
+          <div class="search-dropdown" id="mobile-search-results" role="listbox" aria-label="Saran satwa" hidden></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main" class="page-main">
+    <div class="container">
+      <section class="home-hero" aria-labelledby="hero-title">
+        <img class="hero-bg" src="assets/images/hero-tiger.jpg" srcset="assets/images/hero-tiger-1280.jpg 1280w, assets/images/hero-tiger.jpg 1376w" sizes="(max-width: 1400px) 100vw, 1280px" alt="Harimau Sumatra melangkah keluar dari kabut hutan hujan tropis" width="1376" height="768" fetchpriority="high">
+        <div class="hero-overlay" aria-hidden="true"></div>
+        <div class="hero-content">
+          <h1 class="hero-title" id="hero-title">Jelajahi Keajaiban<br>Satwa Nusantara</h1>
+          <p class="hero-text">Temukan kekayaan fauna endemik Indonesia, pelajari habitat aslinya, dan dukung upaya pelestarian satwa langka.</p>
+          <div class="hero-actions">
+            <a class="btn btn-accent" href="#katalog-satwa">Mulai Eksplorasi </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="catalog-section" id="katalog-satwa" aria-labelledby="catalog-heading">
+        <div class="catalog-head" data-reveal>
+          <div class="catalog-head-main">
+            <p class="eyebrow">Ensiklopedia Fauna Nusantara</p>
+            <h2 class="section-title" id="catalog-heading">Ensiklopedia Satwa Endemik Indonesia</h2>
+            <p class="catalog-head-lead">Telusuri 60 profil satwa endemik pilihan dari Sumatra hingga Papua — lengkap dengan nama ilmiah, ukuran tubuh, habitat, populasi, dan status konservasinya.</p>
+          </div>
+          <dl class="catalog-stats" aria-label="Ringkasan katalog">
+            <div class="catalog-stat"><dt>Spesies</dt><dd>60</dd></div>
+            <div class="catalog-stat"><dt>Wilayah</dt><dd>6</dd></div>
+            <div class="catalog-stat"><dt>Kelas fauna</dt><dd>3</dd></div>
+            <div class="catalog-stat"><dt>Status IUCN</dt><dd>3</dd></div>
+          </dl>
+        </div>
+
+        <div class="catalog-toolbar">
+          <div class="filter-group" id="region-tabs" role="tablist" aria-label="Filter wilayah">
+            <button class="filter-pill active" type="button" role="tab" aria-selected="true" aria-controls="catalog-grid" tabindex="0" data-region="all">Semua</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" aria-controls="catalog-grid" tabindex="-1" data-region="Sumatra">Sumatra</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" aria-controls="catalog-grid" tabindex="-1" data-region="Jawa">Jawa</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" aria-controls="catalog-grid" tabindex="-1" data-region="Kalimantan">Kalimantan</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" aria-controls="catalog-grid" tabindex="-1" data-region="Sulawesi">Sulawesi</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" aria-controls="catalog-grid" tabindex="-1" data-region="Nusa Tenggara">Nusa Tenggara</button>
+            <button class="filter-pill" type="button" role="tab" aria-selected="false" aria-controls="catalog-grid" tabindex="-1" data-region="Papua">Papua</button>
+          </div>
+
+          <div class="catalog-tools">
+            <button class="filter-button" id="filter-toggle" type="button" aria-label="Filter dan urutkan katalog" aria-expanded="false" aria-controls="filter-menu">
+              
+              <span class="filter-button-label">Filter</span>
+              <span class="filter-count" id="filter-count" hidden>0</span>
+              
+            </button>
+            <div class="filter-menu" id="filter-menu" role="dialog" aria-label="Filter katalog" hidden>
+              <div class="filter-menu-head">
+                <span class="filter-menu-title">Saring katalog</span>
+                <button class="filter-reset" id="filter-reset" type="button">Atur ulang</button>
+              </div>
+              <div class="filter-block">
+                <span class="filter-label" id="filter-status-label">Status konservasi</span>
+                <div class="segmented" role="group" aria-labelledby="filter-status-label">
+                  <button class="segmented-btn active" type="button" data-status="all" aria-pressed="true">Semua</button>
+                  <button class="segmented-btn" type="button" data-status="Kritis" aria-pressed="false">Kritis</button>
+                  <button class="segmented-btn" type="button" data-status="Terancam" aria-pressed="false">Terancam</button>
+                  <button class="segmented-btn" type="button" data-status="Rentan" aria-pressed="false">Rentan</button>
+                </div>
+              </div>
+              <div class="filter-block">
+                <span class="filter-label" id="filter-type-label">Jenis hewan</span>
+                <div class="segmented" role="group" aria-labelledby="filter-type-label">
+                  <button class="segmented-btn active" type="button" data-type="all" aria-pressed="true">Semua</button>
+                  <button class="segmented-btn" type="button" data-type="Mamalia" aria-pressed="false">Mamalia</button>
+                  <button class="segmented-btn" type="button" data-type="Burung" aria-pressed="false">Burung</button>
+                  <button class="segmented-btn" type="button" data-type="Reptil" aria-pressed="false">Reptil</button>
+                </div>
+              </div>
+              <div class="filter-block">
+                <label class="filter-label" for="sort-select">Urutkan</label>
+                <div class="select-wrap">
+                  <select class="select-input" id="sort-select">
+                    <option value="default">Pilihan kurator</option>
+                    <option value="name">Nama (A–Z)</option>
+                    <option value="status">Status keterancaman</option>
+                  </select>
+                  
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-info" id="catalog-info" hidden>
+          <span id="catalog-info-text"></span>
+          <button class="catalog-info-clear" id="catalog-info-clear" type="button">Atur ulang</button>
+        </div>
+
+        <div class="catalog-grid" id="catalog-grid" role="tabpanel" aria-live="polite">
+          <noscript>
+            <p class="empty-text">Aktifkan JavaScript untuk menjelajahi katalog satwa endemik interaktif.</p>
+          </noscript>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand-wrap">
+        <a class="logo" href="index.html" aria-label="NusantaraFauna — Beranda">
+          <span class="logo-nusantara">Nusantara</span><span class="logo-fauna">Fauna</span>
+        </a>
+        <p class="footer-copy">© 2026 NusantaraFauna. Ensiklopedia &amp; Konservasi Satwa Endemik Indonesia.</p>
+        <p class="footer-meta">Terakhir diperbarui 17 Desember 2026 · v2.2</p>
+      </div>
+      <nav class="footer-nav" aria-label="Navigasi footer">
+        <a class="footer-link active" href="index.html" aria-current="page">Jelajahi</a>
+        <a class="footer-link" href="peta-habitat.html">Peta Habitat</a>
+        <a class="footer-link" href="ekosistem.html">Ekosistem</a>
+        <a class="footer-link" href="konservasi.html">Konservasi</a>
+        <a class="footer-link" href="donasi.html">Donasi</a>
+        <a class="footer-link" href="metodologi.html">Metodologi &amp; Sumber</a>
+        <button class="footer-link" type="button" data-info-modal="about">Tentang Kami</button>
+        <button class="footer-link" type="button" data-info-modal="contact">Kontak</button>
+      </nav>
+    </div>
+  </footer>
+
+  <div id="modal-root"></div>
+</body>
+</html>
